@@ -53,12 +53,12 @@ enum LightGroup: String, CaseIterable, Identifiable {
     var id: String { rawValue }
     var label: String {
         switch self {
-        case .strings: return "전구 줄"
-        case .tree: return "트리 전구"
-        case .candles: return "촛불"
-        case .path: return "길 조명"
-        case .outdoor: return "가로등"
-        case .moon: return "달빛"
+        case .strings: return String(localized: "전구 줄")
+        case .tree: return String(localized: "트리 전구")
+        case .candles: return String(localized: "촛불")
+        case .path: return String(localized: "길 조명")
+        case .outdoor: return String(localized: "가로등")
+        case .moon: return String(localized: "달빛")
         }
     }
     var symbol: String {
@@ -78,11 +78,11 @@ enum SnowStyle: String, CaseIterable, Identifiable {
     var id: String { rawValue }
     var label: String {
         switch self {
-        case .off: return "그침"
-        case .gentle: return "살살"
-        case .steady: return "소복소복"
-        case .heavy: return "함박눈"
-        case .blizzard: return "눈보라"
+        case .off: return String(localized: "그침")
+        case .gentle: return String(localized: "살살")
+        case .steady: return String(localized: "소복소복")
+        case .heavy: return String(localized: "함박눈")
+        case .blizzard: return String(localized: "눈보라")
         }
     }
     /// (초당 개수, 떨어지는 속도, 눈송이 크기, 흔들림, 회오리, 기본 바람)
@@ -151,7 +151,7 @@ final class ChristmasModel {
         var target = cal.date(from: DateComponents(year: year, month: 12, day: 25))!
         if target < today { target = cal.date(from: DateComponents(year: year + 1, month: 12, day: 25))! }
         let days = cal.dateComponents([.day], from: today, to: target).day ?? 0
-        return days == 0 ? "D-Day · 메리 크리스마스" : "크리스마스까지 D-\(days)"
+        return days == 0 ? String(localized: "D-Day · 메리 크리스마스") : String(localized: "크리스마스까지 D-\(days)")
     }
 
     /// 상태 막대의 짧은 시각 (7:44)
@@ -176,7 +176,7 @@ final class ChristmasModel {
     var todayText: String {
         let f = DateFormatter()
         f.timeZone = ChristmasSettings.timeZone
-        f.locale = Locale(identifier: "ko_KR")
+        f.locale = Locale(identifier: Bundle.main.preferredLocalizations.first ?? "ko")   // 요일을 앱 언어로 (금 / Fri)
         f.dateFormat = "M/d (E)"
         return f.string(from: now)
     }
@@ -638,30 +638,30 @@ enum DecorKind: String, CaseIterable, Identifiable, Codable {
 
     var label: String {
         switch self {
-        case .ornamentRed: return "빨간 방울"
-        case .ornamentGold: return "금색 방울"
-        case .ballSilver: return "은색 방울"
-        case .ballChampagne: return "샴페인 골드"
-        case .ballPearl: return "진주 방울"
-        case .ballEmerald: return "에메랄드 방울"
-        case .ballNavy: return "네이비 방울"
-        case .ballBurgundy: return "버건디 벨벳"
-        case .ballRoseGold: return "로즈골드 방울"
-        case .ballMatteGold: return "무광 골드"
-        case .dropGold: return "금색 물방울"
-        case .finialRed: return "레드 피니얼"
-        case .bellGold: return "금색 종"
-        case .starGold: return "금색 별"
-        case .icicleGlass: return "유리 고드름"
-        case .snowflakeSilver: return "은색 눈꽃"
-        case .candyCane: return "지팡이 사탕"
-        case .miniGift: return "미니 선물"
-        case .giftRed: return "빨간 선물"
-        case .giftGold: return "금색 선물"
-        case .giftWhite: return "흰 선물"
-        case .giftGreen: return "초록 선물"
-        case .lantern: return "랜턴"
-        case .wreath: return "리스"
+        case .ornamentRed: return String(localized: "빨간 방울")
+        case .ornamentGold: return String(localized: "금색 방울")
+        case .ballSilver: return String(localized: "은색 방울")
+        case .ballChampagne: return String(localized: "샴페인 골드")
+        case .ballPearl: return String(localized: "진주 방울")
+        case .ballEmerald: return String(localized: "에메랄드 방울")
+        case .ballNavy: return String(localized: "네이비 방울")
+        case .ballBurgundy: return String(localized: "버건디 벨벳")
+        case .ballRoseGold: return String(localized: "로즈골드 방울")
+        case .ballMatteGold: return String(localized: "무광 골드")
+        case .dropGold: return String(localized: "금색 물방울")
+        case .finialRed: return String(localized: "레드 피니얼")
+        case .bellGold: return String(localized: "금색 종")
+        case .starGold: return String(localized: "금색 별")
+        case .icicleGlass: return String(localized: "유리 고드름")
+        case .snowflakeSilver: return String(localized: "은색 눈꽃")
+        case .candyCane: return String(localized: "지팡이 사탕")
+        case .miniGift: return String(localized: "미니 선물")
+        case .giftRed: return String(localized: "빨간 선물")
+        case .giftGold: return String(localized: "금색 선물")
+        case .giftWhite: return String(localized: "흰 선물")
+        case .giftGreen: return String(localized: "초록 선물")
+        case .lantern: return String(localized: "랜턴")
+        case .wreath: return String(localized: "리스")
         }
     }
     /// Tripo 에셋 (번들에 있으면 그걸 쓰고, 없으면 코드로 만든 모양)
@@ -1832,11 +1832,11 @@ enum HUDPage: Int, CaseIterable, Identifiable {
     var id: Int { rawValue }
     var title: String {
         switch self {
-        case .lights: return "조명"
-        case .snow: return "온실 밖 눈"
-        case .decor: return "장식"
-        case .sound: return "소리"
-        case .weather: return "날씨"
+        case .lights: return String(localized: "조명")
+        case .snow: return String(localized: "온실 밖 눈")
+        case .decor: return String(localized: "장식")
+        case .sound: return String(localized: "소리")
+        case .weather: return String(localized: "날씨")
         }
     }
     /// 날씨 쪽은 실제 날씨를 켠 버전에서만 보여요
@@ -1906,11 +1906,11 @@ struct ChristmasPanel: View {
     var indicators: some View {
         HStack(spacing: 12) {
             if ChristmasSettings.liveWeather && model.showWeatherCard && !model.weatherTemp.isEmpty {
-                indicator("cloud.snow", model.weatherTemp, label: "바깥 기온")
+                indicator("cloud.snow", model.weatherTemp, label: String(localized: "바깥 기온"))
             }
             // 장식 개수는 반짝임 기호 (선물 기호는 선물 장식에만)
-            indicator("sparkles", "장식 \(model.decorCount)개", label: "놓은 장식")
-            indicator("lightbulb", "조명 \(hudPercent(model.master))", label: "모든 조명")
+            indicator("sparkles", String(localized: "장식 \(model.decorCount)개"), label: String(localized: "놓은 장식"))
+            indicator("lightbulb", String(localized: "조명 \(hudPercent(model.master))"), label: String(localized: "모든 조명"))
         }
         .font(.subheadline.weight(.medium))
     }
@@ -1940,9 +1940,9 @@ struct ChristmasPanel: View {
         Button {
             Teleport.toggle(); atTree = Teleport.atTree
         } label: {
-            Label(atTree ? "입구로" : "트리로", systemImage: atTree ? "arrow.uturn.backward" : "arrow.forward")
+            Label(atTree ? String(localized: "입구로") : String(localized: "트리로"), systemImage: atTree ? "arrow.uturn.backward" : "arrow.forward")
         }
-        .accessibilityLabel(atTree ? "입구로 돌아가기" : "트리 앞으로 이동")
+        .accessibilityLabel(atTree ? String(localized: "입구로 돌아가기") : String(localized: "트리 앞으로 이동"))
     }
 
     /// 접힌 상태: 상태 막대 한 줄과 펼치기 단추
@@ -1954,7 +1954,7 @@ struct ChristmasPanel: View {
             teleportButton
             Button { open = true } label: { Image(systemName: "slider.horizontal.3") }
                 .buttonBorderShape(.circle)
-                .accessibilityLabel("펼치기")
+                .accessibilityLabel(String(localized: "펼치기"))
         }
         .padding(.leading, 28).padding(.trailing, 10).padding(.vertical, 10)
         .glassBackgroundEffect(in: Capsule())
@@ -1970,7 +1970,7 @@ struct ChristmasPanel: View {
                 teleportButton
                 Button { adjusting = nil; open = false } label: { Image(systemName: "chevron.down") }
                     .buttonBorderShape(.circle)
-                    .accessibilityLabel("접기")
+                    .accessibilityLabel(String(localized: "접기"))
             }
             Group {
                 switch page {
@@ -2029,9 +2029,9 @@ struct ChristmasPanel: View {
 
     var lights: some View {
         HStack(alignment: .top, spacing: 12) {
-            LevelColumn(title: "모든 조명", symbol: "sun.max", value: $model.master)
+            LevelColumn(title: String(localized: "모든 조명"), symbol: "sun.max", value: $model.master)
             // 천장 빛과 주변 반사 빛을 함께 바꿔요 → 하는 일대로 "온실 밝기"
-            LevelColumn(title: "온실 밝기", symbol: "lamp.ceiling", value: $model.ambient)
+            LevelColumn(title: String(localized: "온실 밝기"), symbol: "lamp.ceiling", value: $model.ambient)
             Grid(horizontalSpacing: 12, verticalSpacing: 12) {
                 GridRow { ForEach(LightGroup.allCases.prefix(3)) { LightTile(group: $0, adjusting: $adjusting) } }
                 GridRow { ForEach(LightGroup.allCases.suffix(3)) { LightTile(group: $0, adjusting: $adjusting) } }
@@ -2054,10 +2054,10 @@ struct ChristmasPanel: View {
             HStack {
                 Text(g.label).font(.callout.weight(.semibold))
                 Spacer()
-                Text(level < 0.005 ? "꺼짐" : hudPercent(level)).font(.callout).monospacedDigit()
+                Text(level < 0.005 ? String(localized: "꺼짐") : hudPercent(level)).font(.callout).monospacedDigit()
             }
             FillBar(value: .constant(level), symbol: "lightbulb", height: 40, interactive: false)
-            Text("공간 속 \(g.label) 깜빡임 중").font(.caption).foregroundStyle(.secondary)
+            Text(String(localized: "공간 속 \(g.label) 깜빡임 중")).font(.caption).foregroundStyle(.secondary)
         }
         .padding(16)
         .frame(width: cardW, height: cardH)
@@ -2139,15 +2139,15 @@ struct ChristmasPanel: View {
             }
             Grid(horizontalSpacing: 12, verticalSpacing: 12) {
                 GridRow {
-                    sliderTile("눈송이 수", value: $model.snowAmount, range: 0.1...2, symbol: "snowflake",
+                    sliderTile(String(localized: "눈송이 수"), value: $model.snowAmount, range: 0.1...2, symbol: "snowflake",
                                text: hudPercent(model.snowAmount / 2))
-                    sliderTile("바람 세기", value: $model.windStrength, range: 0...2.5, symbol: "wind",
-                               text: live ? "날씨 따름" : hudPercent(model.windStrength / 2.5), dimmed: live, onEdit: leaveWeather)
+                    sliderTile(String(localized: "바람 세기"), value: $model.windStrength, range: 0...2.5, symbol: "wind",
+                               text: live ? String(localized: "날씨 따름") : hudPercent(model.windStrength / 2.5), dimmed: live, onEdit: leaveWeather)
                 }
                 GridRow {
-                    sliderTile("바람 방향", value: $model.windAngle, range: 0...(2 * .pi), symbol: "arrow.up.right",
-                               text: live ? "날씨 따름" : "\(Int((model.windAngle * 180 / .pi).rounded()))°", dimmed: live, onEdit: leaveWeather)
-                    sliderTile("눈송이 크기", value: $model.flakeSize, range: 0.5...2, symbol: "snowflake",
+                    sliderTile(String(localized: "바람 방향"), value: $model.windAngle, range: 0...(2 * .pi), symbol: "arrow.up.right",
+                               text: live ? String(localized: "날씨 따름") : "\(Int((model.windAngle * 180 / .pi).rounded()))°", dimmed: live, onEdit: leaveWeather)
+                    sliderTile(String(localized: "눈송이 크기"), value: $model.flakeSize, range: 0.5...2, symbol: "snowflake",
                                text: hudPercent(model.flakeSize / 2))
                 }
             }
@@ -2184,14 +2184,14 @@ struct ChristmasPanel: View {
             .hudTile(radius: small ? 18 : 26, hover: true)
         }
         .buttonStyle(.plain)
-        .accessibilityLabel("\(kind.label) 꺼내기")
+        .accessibilityLabel(String(localized: "\(kind.label) 꺼내기"))
     }
 
     var decor: some View {
         VStack(spacing: 8) {
             HStack(spacing: 8) {
-                option("트리 오너먼트 \(DecorKind.ornaments.count)종", selected: decorGroup == 0, height: 40) { decorGroup = 0 }
-                option("선물·소품 \(DecorKind.props.count)종", selected: decorGroup == 1, height: 40) { decorGroup = 1 }
+                option(String(localized: "트리 오너먼트 \(DecorKind.ornaments.count)종"), selected: decorGroup == 0, height: 40) { decorGroup = 0 }
+                option(String(localized: "선물·소품 \(DecorKind.props.count)종"), selected: decorGroup == 1, height: 40) { decorGroup = 1 }
             }
             if decorGroup == 0 {
                 LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: 6), spacing: 8) {
@@ -2203,7 +2203,7 @@ struct ChristmasPanel: View {
                 }
             }
             Spacer(minLength: 0)
-            wideButton("장식 모두 지우기") { Decor.deleteAll() }
+            wideButton(String(localized: "장식 모두 지우기")) { Decor.deleteAll() }
         }
     }
 
@@ -2220,8 +2220,8 @@ struct ChristmasPanel: View {
                             .frame(width: 44, height: 44)
                             .background(model.carolsOn ? AnyShapeStyle(.white) : AnyShapeStyle(.white.opacity(0.14)), in: Circle())
                         VStack(alignment: .leading, spacing: 2) {
-                            Text("캐롤").font(.callout.weight(.semibold))
-                            Text(model.carolsOn ? "켜짐" : "꺼짐").font(.footnote).foregroundStyle(.secondary)
+                            Text(String(localized: "캐롤")).font(.callout.weight(.semibold))
+                            Text(model.carolsOn ? String(localized: "켜짐") : String(localized: "꺼짐")).font(.footnote).foregroundStyle(.secondary)
                         }
                         Spacer()
                     }
@@ -2230,14 +2230,14 @@ struct ChristmasPanel: View {
                     .hudTile(hover: true)
                 }
                 .buttonStyle(.plain)
-                sliderTile("캐롤 크기", value: $model.carolVolume, range: 0...1, symbol: "speaker.wave.2.fill",
+                sliderTile(String(localized: "캐롤 크기"), value: $model.carolVolume, range: 0...1, symbol: "speaker.wave.2.fill",
                            text: hudPercent(model.carolVolume))
                     .disabled(!model.carolsOn)
                     .opacity(model.carolsOn ? 1 : 0.5)
             }
-            sliderTile("분수 물소리", value: $model.fountainVolume, range: 0...1, symbol: "drop.fill",
+            sliderTile(String(localized: "분수 물소리"), value: $model.fountainVolume, range: 0...1, symbol: "drop.fill",
                        text: hudPercent(model.fountainVolume))
-            Text("오르골로 연주한 옛 캐롤: 고요한 밤, 징글벨, 덱 더 홀스, 위 위시 유 어 메리 크리스마스")
+            Text(String(localized: "오르골로 연주한 옛 캐롤: 고요한 밤, 징글벨, 덱 더 홀스, 위 위시 유 어 메리 크리스마스"))
                 .font(.footnote).foregroundStyle(.secondary)
                 .padding(.horizontal, 6)
         }
@@ -2412,7 +2412,7 @@ struct LightTile: View {
                 .background(on ? AnyShapeStyle(.white) : AnyShapeStyle(.white.opacity(0.14)), in: Circle())
             Spacer(minLength: 8)
             Text(group.label).font(.callout.weight(.semibold)).lineLimit(1).minimumScaleFactor(0.75)
-            Text(on ? hudPercent(level) : "꺼짐").font(.footnote).foregroundStyle(.secondary).monospacedDigit()
+            Text(on ? hudPercent(level) : String(localized: "꺼짐")).font(.footnote).foregroundStyle(.secondary).monospacedDigit()
         }
         .padding(15)
         .frame(width: ChristmasPanel.tileW, height: ChristmasPanel.tileH, alignment: .topLeading)
@@ -2420,7 +2420,7 @@ struct LightTile: View {
         .gesture(press)
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(group.label)
-        .accessibilityValue(on ? hudPercent(level) : "꺼짐")
+        .accessibilityValue(on ? hudPercent(level) : String(localized: "꺼짐"))
         .accessibilityAddTraits(.isButton)
         .accessibilityAction { toggle() }
         .accessibilityAdjustableAction { dir in
@@ -2479,11 +2479,11 @@ struct DecorBar: View {
     var body: some View {
         HStack(spacing: 14) {
             VStack(alignment: .leading, spacing: 1) {
-                Text(model.heldDecor?.label ?? "장식").font(.callout.weight(.semibold))
-                Text("두 손가락으로 집어서 옮기기").font(.caption).foregroundStyle(.secondary)
+                Text(model.heldDecor?.label ?? String(localized: "장식")).font(.callout.weight(.semibold))
+                Text(String(localized: "두 손가락으로 집어서 옮기기")).font(.caption).foregroundStyle(.secondary)
             }
             Button { Decor.deleteSelected() } label: {
-                Label("지우기", systemImage: "trash").font(.callout.weight(.semibold))
+                Label(String(localized: "지우기"), systemImage: "trash").font(.callout.weight(.semibold))
             }
             .buttonBorderShape(.capsule)
         }
