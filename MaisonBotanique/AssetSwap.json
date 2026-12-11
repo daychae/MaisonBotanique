@@ -1,0 +1,2324 @@
+{
+ "hidePrefix": [
+  "Foliage",
+  "Florets",
+  "Crown",
+  "Trunk",
+  "Branch",
+  "BedCurb",
+  "InnerCurb",
+  "Slat",
+  "Leg",
+  "BackFrame",
+  "Arm",
+  "Scroll",
+  "Throw",
+  "Cypress",
+  "Floor",
+  "VestFloor",
+  "X_Gift",
+  "VestEndGlass",
+  "VestEndKnee"
+ ],
+ "hideExact": [
+  "X_Tree",
+  "X_TreeTrunk",
+  "X_TreePlanter",
+  "X_TreeRibbon",
+  "X_OrnRed",
+  "X_OrnGold",
+  "X_OrnSilver",
+  "X_Star",
+  "X_Wreath",
+  "X_WreathBerries",
+  "X_LanternBench",
+  "X_LanternBench_Wax",
+  "X_LanternBench2",
+  "X_LanternBench2_Wax",
+  "X_LanternDoorL",
+  "X_LanternDoorL_Wax",
+  "X_LanternDoorR",
+  "X_LanternDoorR_Wax",
+  "X_LanternVest",
+  "X_LanternVest_Wax"
+ ],
+ "place": [
+  {
+   "asset": "Tripo_Topiary",
+   "position": [
+    4.8497,
+    0.3,
+    2.8
+   ],
+   "yaw": 3.9118
+  },
+  {
+   "asset": "Tripo_Topiary",
+   "position": [
+    4.8497,
+    0.3,
+    -2.8
+   ],
+   "yaw": 4.6584
+  },
+  {
+   "asset": "Tripo_Topiary",
+   "position": [
+    -2.8,
+    0.3,
+    -4.8497
+   ],
+   "yaw": 4.9938
+  },
+  {
+   "asset": "Tripo_Topiary",
+   "position": [
+    -4.8497,
+    0.3,
+    -2.8
+   ],
+   "yaw": 5.9186
+  },
+  {
+   "asset": "Tripo_Topiary",
+   "position": [
+    -4.8497,
+    0.3,
+    2.8
+   ],
+   "yaw": 4.6466
+  },
+  {
+   "asset": "Tripo_Topiary",
+   "position": [
+    -2.8,
+    0.3,
+    4.8497
+   ],
+   "yaw": 5.7922
+  },
+  {
+   "asset": "Tripo_Topiary",
+   "position": [
+    2.8,
+    0.3,
+    4.8497
+   ],
+   "yaw": 0.1822
+  },
+  {
+   "asset": "Tripo_Topiary",
+   "position": [
+    4.8497,
+    0.3,
+    2.8
+   ],
+   "yaw": 2.9241
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    11.14,
+    0.0,
+    -2.2582
+   ],
+   "yaw": 5.9243,
+   "height": 6.647
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    -0.3257,
+    0.0,
+    13.345
+   ],
+   "yaw": 4.0756,
+   "height": 8.826
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    6.4759,
+    0.0,
+    14.3316
+   ],
+   "yaw": 5.6577,
+   "height": 8.391
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    8.3187,
+    0.0,
+    6.9727
+   ],
+   "yaw": 0.7109,
+   "height": 5.077
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    13.3857,
+    0.0,
+    3.4008
+   ],
+   "yaw": 2.9458,
+   "height": 5.317
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    10.4,
+    0.0,
+    -7.8864
+   ],
+   "yaw": 1.5485,
+   "height": 5.508
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    5.9441,
+    0.0,
+    -11.6097
+   ],
+   "yaw": 3.4148,
+   "height": 5.371
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    0.3483,
+    0.0,
+    -14.27
+   ],
+   "yaw": 3.6044,
+   "height": 6.982
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    -4.3459,
+    0.0,
+    -9.6178
+   ],
+   "yaw": 0.0824,
+   "height": 8.311
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    -10.9287,
+    0.0,
+    -9.1603
+   ],
+   "yaw": 1.3611,
+   "height": 6.405
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    -10.2125,
+    0.0,
+    -2.5946
+   ],
+   "yaw": 1.7551,
+   "height": 7.489
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    -10.8168,
+    0.0,
+    2.1927
+   ],
+   "yaw": 5.7546,
+   "height": 5.556
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    -9.4556,
+    0.0,
+    7.1703
+   ],
+   "yaw": 4.8088,
+   "height": 8.247
+  },
+  {
+   "asset": "Tripo_SnowyCypress",
+   "position": [
+    -4.5788,
+    0.0,
+    8.943
+   ],
+   "yaw": 1.0023,
+   "height": 5.824
+  },
+  {
+   "asset": "Tripo_Bench",
+   "position": [
+    -1.7861,
+    0.0,
+    3.0739
+   ],
+   "yaw": 1.5708
+  },
+  {
+   "asset": "Tripo_ChristmasTree",
+   "position": [
+    2.0,
+    0.3,
+    -3.3
+   ],
+   "yaw": 0.0,
+   "height": 6.2
+  },
+  {
+   "asset": "Tripo_Lantern",
+   "position": [
+    -2.05,
+    0.46,
+    2.62
+   ],
+   "yaw": 5.0061,
+   "height": 0.4
+  },
+  {
+   "asset": "Tripo_Lantern",
+   "position": [
+    -2.55,
+    0.3,
+    3.45
+   ],
+   "yaw": 0.8715,
+   "height": 0.563
+  },
+  {
+   "asset": "Tripo_Lantern",
+   "position": [
+    -1.25,
+    0.0,
+    6.15
+   ],
+   "yaw": 3.8776,
+   "height": 0.625
+  },
+  {
+   "asset": "Tripo_Lantern",
+   "position": [
+    1.25,
+    0.0,
+    6.15
+   ],
+   "yaw": 0.7957,
+   "height": 0.625
+  },
+  {
+   "asset": "Tripo_Lantern",
+   "position": [
+    -0.75,
+    0.0,
+    9.3
+   ],
+   "yaw": 0.0111,
+   "height": 0.438
+  },
+  {
+   "asset": "Tripo_GiftRed",
+   "position": [
+    2.6394,
+    0.34,
+    -4.3382
+   ],
+   "yaw": 5.4724,
+   "height": 0.273
+  },
+  {
+   "asset": "Tripo_GiftGold",
+   "position": [
+    3.2567,
+    0.34,
+    -2.7961
+   ],
+   "yaw": 1.3154,
+   "height": 0.327
+  },
+  {
+   "asset": "Tripo_GiftRed",
+   "position": [
+    0.9023,
+    0.34,
+    -3.9828
+   ],
+   "yaw": 1.3532,
+   "height": 0.289
+  },
+  {
+   "asset": "Tripo_GiftGold",
+   "position": [
+    0.9707,
+    0.34,
+    -2.1115
+   ],
+   "yaw": 6.1696,
+   "height": 0.249
+  },
+  {
+   "asset": "Tripo_GiftRed",
+   "position": [
+    2.1441,
+    0.34,
+    -5.002
+   ],
+   "yaw": 5.4787,
+   "height": 0.234
+  },
+  {
+   "asset": "Tripo_GiftGold",
+   "position": [
+    0.9096,
+    0.34,
+    -3.9168
+   ],
+   "yaw": 1.8168,
+   "height": 0.323
+  },
+  {
+   "asset": "Tripo_GiftRed",
+   "position": [
+    1.8398,
+    0.34,
+    -1.9943
+   ],
+   "yaw": 6.0381,
+   "height": 0.31
+  },
+  {
+   "asset": "Tripo_GiftGold",
+   "position": [
+    0.762,
+    0.34,
+    -3.5744
+   ],
+   "yaw": 3.3863,
+   "height": 0.277
+  },
+  {
+   "asset": "Tripo_GiftRed",
+   "position": [
+    3.208,
+    0.34,
+    -4.4777
+   ],
+   "yaw": 4.2568,
+   "height": 0.216
+  },
+  {
+   "asset": "Tripo_GiftGold",
+   "position": [
+    1.857,
+    0.34,
+    -4.9321
+   ],
+   "yaw": 1.286,
+   "height": 0.225
+  },
+  {
+   "asset": "Tripo_GiftRed",
+   "position": [
+    3.5289,
+    0.34,
+    -3.6695
+   ],
+   "yaw": 5.9093,
+   "height": 0.301
+  },
+  {
+   "asset": "Tripo_GiftGold",
+   "position": [
+    0.9332,
+    0.34,
+    -2.523
+   ],
+   "yaw": 4.3372,
+   "height": 0.324
+  },
+  {
+   "asset": "Tripo_GiftRed",
+   "position": [
+    0.8358,
+    0.34,
+    -2.6265
+   ],
+   "yaw": 6.07,
+   "height": 0.259
+  },
+  {
+   "asset": "Tripo_GiftGold",
+   "position": [
+    0.6779,
+    0.34,
+    -2.4356
+   ],
+   "yaw": 5.6127,
+   "height": 0.234
+  },
+  {
+   "asset": "Tripo_LampPost",
+   "position": [
+    2.8074,
+    0.0,
+    9.0757
+   ],
+   "yaw": -0.3
+  },
+  {
+   "asset": "Tripo_LampPost",
+   "position": [
+    7.6058,
+    0.0,
+    5.6922
+   ],
+   "yaw": -0.9283
+  },
+  {
+   "asset": "Tripo_LampPost",
+   "position": [
+    9.499,
+    0.0,
+    0.1345
+   ],
+   "yaw": -1.5566
+  },
+  {
+   "asset": "Tripo_LampPost",
+   "position": [
+    7.764,
+    0.0,
+    -5.4746
+   ],
+   "yaw": -2.185
+  },
+  {
+   "asset": "Tripo_LampPost",
+   "position": [
+    3.0633,
+    0.0,
+    -8.9926
+   ],
+   "yaw": -2.8133
+  },
+  {
+   "asset": "Tripo_LampPost",
+   "position": [
+    -2.8074,
+    0.0,
+    -9.0757
+   ],
+   "yaw": -3.4416
+  },
+  {
+   "asset": "Tripo_LampPost",
+   "position": [
+    -7.6058,
+    0.0,
+    -5.6922
+   ],
+   "yaw": -4.0699
+  },
+  {
+   "asset": "Tripo_LampPost",
+   "position": [
+    -9.499,
+    0.0,
+    -0.1345
+   ],
+   "yaw": -4.6982
+  },
+  {
+   "asset": "Tripo_LampPost",
+   "position": [
+    -7.764,
+    0.0,
+    5.4746
+   ],
+   "yaw": -5.3265
+  },
+  {
+   "asset": "Tripo_LampPost",
+   "position": [
+    -3.0633,
+    0.0,
+    8.9926
+   ],
+   "yaw": -5.9549
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    3.3104,
+    0.3,
+    -1.436
+   ],
+   "yaw": 0.6559,
+   "height": 0.627
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -1.7318,
+    0.3,
+    1.3106
+   ],
+   "yaw": 3.5375,
+   "height": 0.597
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    5.281,
+    0.3,
+    -1.9766
+   ],
+   "yaw": 4.5988,
+   "height": 0.317
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    1.2712,
+    0.3,
+    1.8735
+   ],
+   "yaw": 1.7066,
+   "height": 0.559
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    3.5236,
+    0.3,
+    1.343
+   ],
+   "yaw": 2.3941,
+   "height": 0.625
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    -2.6842,
+    0.3,
+    -3.4698
+   ],
+   "yaw": 3.5843,
+   "height": 0.365
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -1.4025,
+    0.3,
+    -3.3888
+   ],
+   "yaw": 1.6937,
+   "height": 0.65
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    2.009,
+    0.3,
+    2.9668
+   ],
+   "yaw": 1.1227,
+   "height": 0.548
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    -5.4532,
+    0.3,
+    -1.6531
+   ],
+   "yaw": 2.4113,
+   "height": 0.355
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    3.38,
+    0.3,
+    4.5163
+   ],
+   "yaw": 3.0329,
+   "height": 0.506
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -3.0066,
+    0.3,
+    3.0818
+   ],
+   "yaw": 0.2408,
+   "height": 0.659
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    -1.4068,
+    0.3,
+    -2.2644
+   ],
+   "yaw": 1.6651,
+   "height": 0.339
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -1.2991,
+    0.3,
+    3.3352
+   ],
+   "yaw": 4.0867,
+   "height": 0.601
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    4.4911,
+    0.3,
+    1.5994
+   ],
+   "yaw": 3.3129,
+   "height": 0.634
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    -2.1314,
+    0.3,
+    5.2232
+   ],
+   "yaw": 1.7044,
+   "height": 0.346
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -4.2057,
+    0.3,
+    2.3413
+   ],
+   "yaw": 2.6305,
+   "height": 0.558
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -2.9153,
+    0.3,
+    -1.9712
+   ],
+   "yaw": 1.3392,
+   "height": 0.5
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    -3.2244,
+    0.3,
+    -4.3732
+   ],
+   "yaw": 5.1246,
+   "height": 0.353
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    3.0136,
+    0.3,
+    2.4525
+   ],
+   "yaw": 3.4613,
+   "height": 0.513
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -1.4519,
+    0.3,
+    -5.4419
+   ],
+   "yaw": 0.7214,
+   "height": 0.55
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    -4.08,
+    0.3,
+    -3.842
+   ],
+   "yaw": 1.0413,
+   "height": 0.371
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -4.0972,
+    0.3,
+    1.3056
+   ],
+   "yaw": 2.3569,
+   "height": 0.639
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -1.3194,
+    0.3,
+    2.3286
+   ],
+   "yaw": 0.6538,
+   "height": 0.506
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    4.2,
+    0.3,
+    -3.7536
+   ],
+   "yaw": 4.4799,
+   "height": 0.351
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -5.3143,
+    0.3,
+    1.4336
+   ],
+   "yaw": 2.3444,
+   "height": 0.587
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    3.0591,
+    0.3,
+    3.5537
+   ],
+   "yaw": 5.5969,
+   "height": 0.483
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    3.8937,
+    0.3,
+    2.9368
+   ],
+   "yaw": 0.9743,
+   "height": 0.382
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -4.4309,
+    0.3,
+    3.4534
+   ],
+   "yaw": 0.0731,
+   "height": 0.482
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -2.9524,
+    0.3,
+    1.2979
+   ],
+   "yaw": 3.9999,
+   "height": 0.559
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    -4.2906,
+    0.3,
+    -1.4795
+   ],
+   "yaw": 2.7937,
+   "height": 0.302
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    2.5063,
+    0.3,
+    1.5439
+   ],
+   "yaw": 3.2818,
+   "height": 0.634
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -3.5473,
+    0.3,
+    4.3228
+   ],
+   "yaw": 5.578,
+   "height": 0.574
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    -4.5453,
+    0.3,
+    -2.8632
+   ],
+   "yaw": 0.8062,
+   "height": 0.414
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    1.3708,
+    0.3,
+    5.2652
+   ],
+   "yaw": 5.2045,
+   "height": 0.624
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    4.1183,
+    0.3,
+    -2.3492
+   ],
+   "yaw": 4.7005,
+   "height": 0.53
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    -2.2417,
+    0.3,
+    3.9289
+   ],
+   "yaw": 5.1975,
+   "height": 0.358
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    1.4084,
+    0.3,
+    -5.4886
+   ],
+   "yaw": 3.4865,
+   "height": 0.649
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -2.0131,
+    0.3,
+    -1.2872
+   ],
+   "yaw": 3.4953,
+   "height": 0.515
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    4.4506,
+    0.3,
+    -1.2981
+   ],
+   "yaw": 0.3866,
+   "height": 0.321
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    -1.4921,
+    0.3,
+    -4.405
+   ],
+   "yaw": 3.2114,
+   "height": 0.594
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    1.3328,
+    0.3,
+    3.9033
+   ],
+   "yaw": 1.2497,
+   "height": 0.506
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    -2.431,
+    0.3,
+    -4.9933
+   ],
+   "yaw": 2.0824,
+   "height": 0.418
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    4.9785,
+    0.3,
+    2.5756
+   ],
+   "yaw": 6.0588,
+   "height": 0.52
+  },
+  {
+   "asset": "Tripo_Poinsettia",
+   "position": [
+    5.4793,
+    0.3,
+    1.337
+   ],
+   "yaw": 2.9923,
+   "height": 0.6
+  },
+  {
+   "asset": "Tripo_Hellebore",
+   "position": [
+    2.2668,
+    0.3,
+    4.6423
+   ],
+   "yaw": 2.782,
+   "height": 0.372
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -6.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -6.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -5.5,
+    0.0,
+    3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -5.5,
+    0.0,
+    2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -5.5,
+    0.0,
+    1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -5.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -5.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -5.5,
+    0.0,
+    -1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -5.5,
+    0.0,
+    -2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -5.5,
+    0.0,
+    -3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -4.5,
+    0.0,
+    4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -4.5,
+    0.0,
+    3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -4.5,
+    0.0,
+    2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -4.5,
+    0.0,
+    1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -4.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -4.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -4.5,
+    0.0,
+    -1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -4.5,
+    0.0,
+    -2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -4.5,
+    0.0,
+    -3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -4.5,
+    0.0,
+    -4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -3.5,
+    0.0,
+    5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -3.5,
+    0.0,
+    4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -3.5,
+    0.0,
+    3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -3.5,
+    0.0,
+    2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -3.5,
+    0.0,
+    1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -3.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -3.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -3.5,
+    0.0,
+    -1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -3.5,
+    0.0,
+    -2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -3.5,
+    0.0,
+    -3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -3.5,
+    0.0,
+    -4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -3.5,
+    0.0,
+    -5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -2.5,
+    0.0,
+    5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -2.5,
+    0.0,
+    4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -2.5,
+    0.0,
+    3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -2.5,
+    0.0,
+    2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -2.5,
+    0.0,
+    1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -2.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -2.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -2.5,
+    0.0,
+    -1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -2.5,
+    0.0,
+    -2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -2.5,
+    0.0,
+    -3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -2.5,
+    0.0,
+    -4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -2.5,
+    0.0,
+    -5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -1.5,
+    0.0,
+    5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -1.5,
+    0.0,
+    4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -1.5,
+    0.0,
+    3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -1.5,
+    0.0,
+    2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -1.5,
+    0.0,
+    1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -1.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -1.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -1.5,
+    0.0,
+    -1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -1.5,
+    0.0,
+    -2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -1.5,
+    0.0,
+    -3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -1.5,
+    0.0,
+    -4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -1.5,
+    0.0,
+    -5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    6.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    -1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    -2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    -3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    -4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    -5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    -0.5,
+    0.0,
+    -6.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    6.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    -1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    -2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    -3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    -4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    -5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.5,
+    0.0,
+    -6.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    1.5,
+    0.0,
+    5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    1.5,
+    0.0,
+    4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    1.5,
+    0.0,
+    3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    1.5,
+    0.0,
+    2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    1.5,
+    0.0,
+    1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    1.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    1.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    1.5,
+    0.0,
+    -1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    1.5,
+    0.0,
+    -2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    1.5,
+    0.0,
+    -3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    1.5,
+    0.0,
+    -4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    1.5,
+    0.0,
+    -5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    2.5,
+    0.0,
+    5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    2.5,
+    0.0,
+    4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    2.5,
+    0.0,
+    3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    2.5,
+    0.0,
+    2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    2.5,
+    0.0,
+    1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    2.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    2.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    2.5,
+    0.0,
+    -1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    2.5,
+    0.0,
+    -2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    2.5,
+    0.0,
+    -3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    2.5,
+    0.0,
+    -4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    2.5,
+    0.0,
+    -5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    3.5,
+    0.0,
+    5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    3.5,
+    0.0,
+    4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    3.5,
+    0.0,
+    3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    3.5,
+    0.0,
+    2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    3.5,
+    0.0,
+    1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    3.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    3.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    3.5,
+    0.0,
+    -1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    3.5,
+    0.0,
+    -2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    3.5,
+    0.0,
+    -3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    3.5,
+    0.0,
+    -4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    3.5,
+    0.0,
+    -5.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    4.5,
+    0.0,
+    4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    4.5,
+    0.0,
+    3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    4.5,
+    0.0,
+    2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    4.5,
+    0.0,
+    1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    4.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    4.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    4.5,
+    0.0,
+    -1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    4.5,
+    0.0,
+    -2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    4.5,
+    0.0,
+    -3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    4.5,
+    0.0,
+    -4.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    5.5,
+    0.0,
+    3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    5.5,
+    0.0,
+    2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    5.5,
+    0.0,
+    1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    5.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    5.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    5.5,
+    0.0,
+    -1.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    5.5,
+    0.0,
+    -2.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    5.5,
+    0.0,
+    -3.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    6.5,
+    0.0,
+    0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    6.5,
+    0.0,
+    -0.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.0,
+    0.0,
+    9.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.0,
+    0.0,
+    8.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.0,
+    0.0,
+    7.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_BrickTile",
+   "position": [
+    0.0,
+    0.0,
+    6.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "Tripo_Wreath",
+   "position": [
+    0.0,
+    2.565,
+    6.27
+   ],
+   "yaw": 3.1416,
+   "height": 0.72
+  },
+  {
+   "asset": "Tripo_Wreath",
+   "position": [
+    0.0,
+    2.47,
+    6.58
+   ],
+   "yaw": 0.0,
+   "height": 0.5
+  }
+ ]
+}

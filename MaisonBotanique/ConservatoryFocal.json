@@ -1,0 +1,434 @@
+{
+  "viewer": [
+    0.0,
+    0.0,
+    8.9
+  ],
+  "flowers": [
+    {
+      "model": "Lily_White",
+      "position": [
+        2.192,
+        0.98,
+        2.192
+      ],
+      "facing": [
+        -0.6444,
+        0.4117,
+        -0.6444
+      ],
+      "up": [
+        0.2911,
+        0.9113,
+        0.2911
+      ],
+      "scale": 1.425,
+      "stemStart": [
+        2.192,
+        0.3,
+        2.192
+      ],
+      "role": "hero",
+      "chapter": "morning"
+    },
+    {
+      "model": "Orchid_White",
+      "position": [
+        1.9846,
+        0.8646,
+        4.1094
+      ],
+      "facing": [
+        -0.6017,
+        0.3304,
+        -0.7272
+      ],
+      "up": [
+        0.2106,
+        0.9439,
+        0.2545
+      ],
+      "scale": 1.089,
+      "stemStart": [
+        1.9846,
+        0.3,
+        4.1094
+      ],
+      "role": "hidden",
+      "chapter": "morning"
+    },
+    {
+      "model": "Bud_Cream",
+      "position": [
+        4.3302,
+        0.8962,
+        2.5314
+      ],
+      "facing": [
+        -0.5357,
+        0.669,
+        -0.5152
+      ],
+      "up": [
+        0.4822,
+        0.7433,
+        0.4637
+      ],
+      "scale": 1.035,
+      "stemStart": [
+        4.3302,
+        0.3,
+        2.5314
+      ],
+      "role": "hidden",
+      "chapter": "morning"
+    },
+    {
+      "model": "Orchid_Lilac",
+      "position": [
+        1.8865,
+        0.8823,
+        5.0529
+      ],
+      "facing": [
+        -0.1715,
+        0.3304,
+        -0.9281
+      ],
+      "up": [
+        0.06,
+        0.9439,
+        0.3249
+      ],
+      "scale": 1.124,
+      "stemStart": [
+        1.8865,
+        0.3,
+        5.0529
+      ],
+      "role": "hidden",
+      "chapter": "morning"
+    },
+    {
+      "model": "Silk_Peony",
+      "position": [
+        2.192,
+        0.98,
+        -2.192
+      ],
+      "facing": [
+        -0.6444,
+        0.4117,
+        0.6444
+      ],
+      "up": [
+        0.2911,
+        0.9113,
+        -0.2911
+      ],
+      "scale": 1.14,
+      "stemStart": [
+        2.192,
+        0.3,
+        -2.192
+      ],
+      "role": "hero",
+      "chapter": "noon"
+    },
+    {
+      "model": "Anthurium_Pink",
+      "position": [
+        1.8186,
+        0.9298,
+        -5.0624
+      ],
+      "facing": [
+        0.0211,
+        0.3304,
+        0.9436
+      ],
+      "up": [
+        -0.0074,
+        0.9439,
+        -0.3303
+      ],
+      "scale": 1.141,
+      "stemStart": [
+        1.8186,
+        0.3,
+        -5.0624
+      ],
+      "role": "hidden",
+      "chapter": "noon"
+    },
+    {
+      "model": "Bud_Pink",
+      "position": [
+        3.6021,
+        0.8041,
+        -3.3847
+      ],
+      "facing": [
+        -0.6171,
+        0.669,
+        0.4143
+      ],
+      "up": [
+        0.5554,
+        0.7433,
+        -0.3729
+      ],
+      "scale": 1.073,
+      "stemStart": [
+        3.6021,
+        0.3,
+        -3.3847
+      ],
+      "role": "hidden",
+      "chapter": "noon"
+    },
+    {
+      "model": "Anthurium_Coral",
+      "position": [
+        3.5662,
+        0.9364,
+        -2.0187
+      ],
+      "facing": [
+        -0.822,
+        0.3304,
+        0.464
+      ],
+      "up": [
+        0.2877,
+        0.9439,
+        -0.1624
+      ],
+      "scale": 1.082,
+      "stemStart": [
+        3.5662,
+        0.3,
+        -2.0187
+      ],
+      "role": "hidden",
+      "chapter": "noon"
+    },
+    {
+      "model": "Silk_Ranunculus",
+      "position": [
+        -2.192,
+        0.98,
+        -2.192
+      ],
+      "facing": [
+        0.6444,
+        0.4117,
+        0.6444
+      ],
+      "up": [
+        -0.2911,
+        0.9113,
+        -0.2911
+      ],
+      "scale": 1.211,
+      "stemStart": [
+        -2.192,
+        0.3,
+        -2.192
+      ],
+      "role": "hero",
+      "chapter": "afternoon"
+    },
+    {
+      "model": "Orchid_Lilac",
+      "position": [
+        -2.1235,
+        0.8812,
+        -4.3705
+      ],
+      "facing": [
+        0.546,
+        0.3304,
+        0.7699
+      ],
+      "up": [
+        -0.1911,
+        0.9439,
+        -0.2695
+      ],
+      "scale": 1.112,
+      "stemStart": [
+        -2.1235,
+        0.3,
+        -4.3705
+      ],
+      "role": "hidden",
+      "chapter": "afternoon"
+    },
+    {
+      "model": "Orchid_White",
+      "position": [
+        -3.4337,
+        0.8304,
+        -2.7955
+      ],
+      "facing": [
+        0.6529,
+        0.3304,
+        0.6816
+      ],
+      "up": [
+        -0.2285,
+        0.9439,
+        -0.2386
+      ],
+      "scale": 1.069,
+      "stemStart": [
+        -3.4337,
+        0.3,
+        -2.7955
+      ],
+      "role": "hidden",
+      "chapter": "afternoon"
+    },
+    {
+      "model": "Bud_Cream",
+      "position": [
+        -4.6138,
+        0.9151,
+        -2.0943
+      ],
+      "facing": [
+        0.4476,
+        0.669,
+        0.5934
+      ],
+      "up": [
+        -0.4028,
+        0.7433,
+        -0.5341
+      ],
+      "scale": 1.18,
+      "stemStart": [
+        -4.6138,
+        0.3,
+        -2.0943
+      ],
+      "role": "hidden",
+      "chapter": "afternoon"
+    },
+    {
+      "model": "Anthurium_Burgundy",
+      "position": [
+        -2.192,
+        0.98,
+        2.192
+      ],
+      "facing": [
+        0.6444,
+        0.4117,
+        -0.6444
+      ],
+      "up": [
+        -0.2911,
+        0.9113,
+        0.2911
+      ],
+      "scale": 1.425,
+      "stemStart": [
+        -2.192,
+        0.3,
+        2.192
+      ],
+      "role": "hero",
+      "chapter": "dusk"
+    },
+    {
+      "model": "Anthurium_Burgundy",
+      "position": [
+        -1.4875,
+        0.9373,
+        4.317
+      ],
+      "facing": [
+        0.0558,
+        0.3304,
+        -0.9422
+      ],
+      "up": [
+        -0.0195,
+        0.9439,
+        0.3298
+      ],
+      "scale": 1.199,
+      "stemStart": [
+        -1.4875,
+        0.3,
+        4.317
+      ],
+      "role": "hidden",
+      "chapter": "dusk"
+    },
+    {
+      "model": "Bud_Pink",
+      "position": [
+        -2.7687,
+        0.9054,
+        4.2427
+      ],
+      "facing": [
+        0.5418,
+        0.669,
+        -0.5089
+      ],
+      "up": [
+        -0.4876,
+        0.7433,
+        0.458
+      ],
+      "scale": 1.088,
+      "stemStart": [
+        -2.7687,
+        0.3,
+        4.2427
+      ],
+      "role": "hidden",
+      "chapter": "dusk"
+    },
+    {
+      "model": "Anthurium_Pink",
+      "position": [
+        -3.2913,
+        0.9053,
+        1.8647
+      ],
+      "facing": [
+        0.7871,
+        0.3304,
+        -0.521
+      ],
+      "up": [
+        -0.2755,
+        0.9439,
+        0.1823
+      ],
+      "scale": 1.045,
+      "stemStart": [
+        -3.2913,
+        0.3,
+        1.8647
+      ],
+      "role": "hidden",
+      "chapter": "dusk"
+    }
+  ],
+  "bouquet": {
+    "position": [
+      -1.8782,
+      0.48,
+      3.3939
+    ],
+    "yaw": -0.2618,
+    "scale": 0.75
+  }
+}

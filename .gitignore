@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Xcode user state / build output
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+
+# Reality Composer Pro caches
+*.realitycomposerpro/.cache/
+*.realitycomposerpro/WorkspaceData/*.rcuserdata
+
+# backups
+*.bak*
+
+# 개인 백업 폴더 (원본 모델, 예전 git 기록 등) — 저장소에 올리지 않아요
+Backups/
+
+# Reality Composer Pro 가져오기 설정 (내 컴퓨터 경로가 들어 있어요)
+**/*.realitycomposerpro/*.import/
+
+# 애셋은 공개하지 않아요 (3D 모델·텍스처·환경맵·소리). 코드만 공개해요
+*.usdz
+*.exr
+*.wav
+*.m4a
+# 앱에서 쓰지 않는 Reality Composer Pro 기본 프로젝트
+**/MyProject.realitycomposerpro/
