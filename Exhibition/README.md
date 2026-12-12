@@ -39,3 +39,4 @@ The work began with the Christmas decorations that light up city department-stor
 
 - `thumbnail.png` — 16:9 thumbnail (1920×1080)
 - `thumbnail_square.png` — square thumbnail (1080×1080)
+- `tree-fountain.png` — the decorated tree and fountain (1920×1080)

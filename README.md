@@ -2,6 +2,8 @@
 
 ![Maison Botanique](Exhibition/thumbnail.png)
 
+![The decorated tree and fountain on a snowy night](Exhibition/tree-fountain.png)
+
 An immersive spatial experience for Apple Vision Pro. Step into a lit glass conservatory on a snowy Christmas night, change the lights and the snowfall, and decorate the tree by picking up ornaments and gifts with your hands.
 
 - **Platform**: Apple Vision Pro (visionOS 27)
