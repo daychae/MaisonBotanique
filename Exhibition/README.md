@@ -2,6 +2,11 @@
 
 ![Thumbnail](thumbnail.png)
 
+## Exhibited at
+
+**Spatial Computing & IoT Exhibition** — Thursday, December 3, 2026, 14:30–16:30, NURILAB
+Website: https://spatial-iot-exhibition.vercel.app/ · Poster: [poster.jpg](poster.jpg)
+
 ## Title
 
 **Maison Botanique: Noël Under Glass**
@@ -40,3 +45,4 @@ The work began with the Christmas decorations that light up city department-stor
 - `thumbnail.png` — 16:9 thumbnail (1920×1080)
 - `thumbnail_square.png` — square thumbnail (1080×1080)
 - `tree-fountain.png` — the decorated tree and fountain (1920×1080)
+- `poster.jpg` — exhibition poster

@@ -11,6 +11,15 @@ An immersive spatial experience for Apple Vision Pro. Step into a lit glass cons
 - **Languages**: English and Korean (String Catalog, follows the device language)
 - **Code**: about 6,800 lines of Swift
 
+## Exhibition
+
+Shown at the **Spatial Computing & IoT Exhibition** — Thursday, December 3, 2026, 14:30–16:30, NURILAB. Visitors put on Apple Vision Pro, walked into the conservatory and decorated the tree themselves.
+
+- Exhibition website: https://spatial-iot-exhibition.vercel.app/
+- Exhibition notes for this work: [Exhibition/README.md](Exhibition/README.md)
+
+<img src="Exhibition/poster.jpg" alt="Spatial Computing & IoT Exhibition poster" width="360">
+
 ## Features
 
 | Feature | Description |
