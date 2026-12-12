@@ -34,15 +34,16 @@ Shown at the **Spatial Computing & IoT Exhibition** — Thursday, December 3, 20
 **At the exhibition**
 
 <p>
-<img src="Exhibition/photos/visitor-in-garden.jpg" alt="A visitor reaching into the conservatory in Apple Vision Pro, with the live view on a monitor" width="49%">
-<img src="Exhibition/photos/visitor-at-station.jpg" alt="A visitor trying the work at the exhibition station" width="49%">
+<img src="Exhibition/photos/visitor-putting-on-headset.jpg" alt="A visitor putting on Apple Vision Pro while I guide the demo" width="32%">
+<img src="Exhibition/photos/visitor-in-garden.jpg" alt="A visitor reaching into the conservatory in Apple Vision Pro, with the live view on a monitor" width="32%">
+<img src="Exhibition/photos/visitor-at-station.jpg" alt="A visitor trying the work at the exhibition station" width="32%">
+</p>
+<p>
+<img src="Exhibition/photos/certificate.jpg" alt="Receiving the certificate of participation at the Spatial Computing Exhibition 2026" width="66%">
 </p>
 <p>
 <img src="Exhibition/photos/exhibit-station.jpg" alt="The exhibition station with the scene shown on a laptop" width="32%">
 <img src="Exhibition/photos/venue-poster.jpg" alt="Exhibition signage at NURILAB" width="32%">
-</p>
-<p>
-<img src="Exhibition/photos/certificate.jpg" alt="Receiving the certificate of participation at the Spatial Computing Exhibition 2026" width="66%">
 </p>
 
 ## Features
