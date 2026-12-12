@@ -10,6 +10,7 @@ An immersive spatial experience for Apple Vision Pro. Step into a lit glass cons
 - **Tech**: SwiftUI · RealityKit · ARKit, Blender, Python
 - **Languages**: English and Korean (String Catalog, follows the device language)
 - **Code**: about 6,800 lines of Swift
+- **Status**: Exhibited in December 2026. Not yet on the App Store; a release is planned.
 
 ## Exhibition
 
