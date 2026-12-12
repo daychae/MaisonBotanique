@@ -1270,6 +1270,40 @@
           }
         }
       }
+    },
+    "큰 빨간 방울": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Large red bauble"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "큰 빨간 방울"
+          }
+        }
+      }
+    },
+    "큰 금색 방울": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Large gold bauble"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "큰 금색 방울"
+          }
+        }
+      }
     }
   },
   "version": "1.0"

@@ -628,6 +628,8 @@ enum DecorKind: String, CaseIterable, Identifiable, Codable {
     // 트리 오너먼트: 트리 가까이에서 놓으면 가장 가까운 가지에 걸려요
     case ornamentRed, ornamentGold
     case ballSilver, ballChampagne, ballPearl, ballEmerald, ballNavy, ballBurgundy, ballRoseGold, ballMatteGold
+    // 대형 트리용 큰 방울 (지름 약 30cm): 멀리서도 트리 장식이 보이게
+    case ballGrandRed, ballGrandGold
     case dropGold, finialRed, bellGold, starGold, icicleGlass, snowflakeSilver, candyCane, miniGift
     // 선물·소품: 선물과 랜턴은 바닥에 내려앉고, 리스는 놓은 자리에 걸려요
     case giftRed, giftGold, giftWhite, giftGreen, lantern, wreath
@@ -648,6 +650,8 @@ enum DecorKind: String, CaseIterable, Identifiable, Codable {
         case .ballBurgundy: return String(localized: "버건디 벨벳")
         case .ballRoseGold: return String(localized: "로즈골드 방울")
         case .ballMatteGold: return String(localized: "무광 골드")
+        case .ballGrandRed: return String(localized: "큰 빨간 방울")
+        case .ballGrandGold: return String(localized: "큰 금색 방울")
         case .dropGold: return String(localized: "금색 물방울")
         case .finialRed: return String(localized: "레드 피니얼")
         case .bellGold: return String(localized: "금색 종")
@@ -681,6 +685,7 @@ enum DecorKind: String, CaseIterable, Identifiable, Codable {
         switch self {
         case .ornamentRed, .ornamentGold, .ballSilver, .ballChampagne, .ballPearl, .ballEmerald, .ballNavy,
              .ballBurgundy, .ballRoseGold, .ballMatteGold: return 0.15
+        case .ballGrandRed, .ballGrandGold: return 0.3
         case .dropGold: return 0.19
         case .finialRed: return 0.26
         case .bellGold: return 0.15
@@ -715,6 +720,8 @@ enum DecorKind: String, CaseIterable, Identifiable, Codable {
         case .ballBurgundy: return ([0.4, 0.03, 0.07], 0, 0.7)
         case .ballRoseGold: return ([0.9, 0.6, 0.5], 1, 0.2)
         case .ballMatteGold: return ([0.85, 0.65, 0.3], 1, 0.55)
+        case .ballGrandRed: return ([0.78, 0.04, 0.06], 0.2, 0.1)
+        case .ballGrandGold: return ([0.95, 0.76, 0.4], 1, 0.18)
         case .dropGold, .bellGold: return ([0.95, 0.75, 0.38], 1, 0.16)
         case .starGold: return ([0.95, 0.76, 0.4], 1, 0.35)
         case .finialRed: return ([0.75, 0.04, 0.07], 0.35, 0.1)
@@ -733,7 +740,7 @@ enum DecorKind: String, CaseIterable, Identifiable, Codable {
         func g(_ t: Float, _ c: Float, _ w: Float) -> Float { exp(-pow((t - c) / w, 2)) }
         switch self {
         case .ornamentRed, .ornamentGold, .ballSilver, .ballChampagne, .ballPearl, .ballEmerald, .ballNavy,
-             .ballBurgundy, .ballRoseGold, .ballMatteGold:
+             .ballBurgundy, .ballRoseGold, .ballMatteGold, .ballGrandRed, .ballGrandGold:
             return (0.12, { 0.12 * sqrt(max(0, $0 * (1 - $0))) })
         case .dropGold:
             return (0.155, { 0.046 * pow(max(0, sin(.pi * pow($0, 1.6))), 0.85) })
