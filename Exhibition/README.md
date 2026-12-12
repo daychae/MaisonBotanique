@@ -21,7 +21,7 @@ The work began with the Christmas decorations that light up city department-stor
 ## How to experience it
 
 1. Put on Apple Vision Pro, launch the app and tap "Show Immersive Space".
-2. Use the panel at your front right to adjust the lights, snow and decorations. The panel follows you as you move.
+2. Use the panel at your front right to adjust the lights, snow and decorations. The panel follows you as you move; drag the handle under it to place it wherever is comfortable.
 3. In the "Decor" tab, take out an ornament or gift, pinch it with two fingers and move it wherever you like. Ornaments placed near the tree hang on its branches; gifts settle under the tree.
 4. Tap the "To tree" button to move in front of the tree without walking.
 

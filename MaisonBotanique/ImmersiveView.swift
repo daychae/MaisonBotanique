@@ -14,12 +14,22 @@ struct ImmersiveView: View {
             content.add(scene)
             Soundscape.startPending()   // 장면이 붙은 뒤에 소리를 틀어요
             Teleport.garden = scene.findEntity(named: "Garden")
-            // 크리스마스 HUD: 상태 막대, 조명·눈·장식·소리 쪽 (내 왼쪽 앞, 내가 움직이면 따라와요)
+            // 크리스마스 HUD: 상태 막대, 조명·눈·장식·소리 쪽 (내 오른쪽 앞, 내가 움직이면 따라와요. 아래 손잡이로 옮길 수 있어요)
             if ChristmasSettings.enabled, let panel = attachments.entity(for: "christmas") {
                 panel.position = HUDFollow.fallbackPosition
                 panel.orientation = HUDFollow.fallbackOrientation
                 content.add(panel)
                 HUDFollow.panel = panel
+                if let handle = attachments.entity(for: "hudHandle") {
+                    handle.name = "HUDHandle"
+                    // 장식처럼 집을 수 있도록 충돌 상자와 입력 대상을 달아요
+                    let hb = handle.visualBounds(relativeTo: handle)
+                    handle.components.set(CollisionComponent(shapes: [ShapeResource.generateBox(size: max(hb.extents, [0.12, 0.04, 0.02])).offsetBy(translation: hb.center)]))
+                    handle.components.set(InputTargetComponent())
+                    panel.addChild(handle)
+                    HUDFollow.handle = handle
+                    HUDFollow.placeHandle()
+                }
                 Task { await HUDFollow.start() }
             }
             // 장식 위에 뜨는 이름·지우기 막대: 늘 나를 바라봐요
@@ -43,6 +53,9 @@ struct ImmersiveView: View {
             Attachment(id: "christmas") {
                 ChristmasPanel()
             }
+            Attachment(id: "hudHandle") {
+                HUDHandle()
+            }
             Attachment(id: "decorBar") {
                 DecorBar()
             }
@@ -60,12 +73,18 @@ struct ImmersiveView: View {
             DragGesture(minimumDistance: 5)
                 .targetedToAnyEntity()
                 .onChanged { value in
-                    guard Decor.owns(value.entity) else { return }
                     let start = value.convert(value.startLocation3D, from: .local, to: .scene)
                     let current = value.convert(value.location3D, from: .local, to: .scene)
+                    if value.entity === HUDFollow.handle {
+                        HUDFollow.drag(to: current, start: start)   // HUD 패널 옮기기
+                        return
+                    }
+                    guard Decor.owns(value.entity) else { return }
                     Decor.drag(value.entity, start: start, current: current)
                 }
-                .onEnded { _ in Decor.endDrag() }
+                .onEnded { value in
+                    if value.entity === HUDFollow.handle { HUDFollow.endDrag() } else { Decor.endDrag() }
+                }
         )
         // 장식 돌리기: 두 손가락으로 비틀면 제자리에서 돌아요
         .gesture(

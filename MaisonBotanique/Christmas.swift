@@ -1687,8 +1687,12 @@ final class Locator: NSObject, CLLocationManagerDelegate {
 enum HUDFollow {
     static weak var panel: Entity?
     /// 머리 기준 HUD 자리: 오른쪽 0.6m (오른손으로 누르기 편하게), 눈보다 0.22m 아래, 앞 0.85m. 나를 향해 0.55rad 돌아 있어요
-    static let offset = SIMD3<Float>(0.6, -0.22, -0.85)
-    static let faceTurn: Float = -0.55
+    /// 손잡이로 옮기면 바뀌어요 (앱을 다시 켜면 기본 자리로)
+    static var offset = SIMD3<Float>(0.6, -0.22, -0.85)
+    static var faceTurn: Float = -0.55
+    /// 패널 아래 손잡이: 집어서 옮기면 그 자리가 내 기준 새 자리가 돼요
+    static weak var handle: Entity?
+    static var dragging: SIMD3<Float>?   // 집은 순간의 패널 위치
     static let fallbackPosition = SIMD3<Float>(0.6, 1.3, -0.85)
     static let fallbackOrientation = simd_quatf(angle: -0.55, axis: [0, 1, 0])
     /// 이만큼 걸어가면 따라와요 (m)
@@ -1736,7 +1740,9 @@ enum HUDFollow {
     static func angle(_ a: Float) -> Float { atan2(sin(a), cos(a)) }
 
     static func update(dt raw: Float) {
-        guard let panel, let h = head() else { return }
+        guard let panel else { return }
+        placeHandle()
+        guard dragging == nil, let h = head() else { return }
         let dt = min(raw, 0.05)
         guard var g = goal, var c = cur else {
             goal = h; cur = h; place(panel, at: h); return
@@ -1757,6 +1763,40 @@ enum HUDFollow {
         if turning, abs(angle(c.yaw - h.yaw)) < 0.04 { turning = false; turnedFor = 0 }
         goal = g; cur = c
         place(panel, at: c)
+    }
+
+    /// 손잡이는 늘 패널 아래 가장자리 바로 밑에 (패널을 접으면 같이 올라가요)
+    static func placeHandle() {
+        guard let panel, let handle else { return }
+        let b = panel.visualBounds(relativeTo: panel)
+        let bottom = (panel as? ViewAttachmentEntity)?.attachment.bounds.min.y ?? b.min.y
+        handle.position = [0, bottom - 0.03, 0.005]
+    }
+
+    /// 손잡이를 집어 옮기는 중: 패널이 손을 따라와요.
+    /// 손 위치는 손잡이(=패널과 함께 움직임) 기준으로 들어오므로, 그동안 패널이 움직인 만큼 빼서 실제 손 위치를 구해요.
+    /// 그래서 옮기는 동안에는 패널을 돌리지 않고, 놓을 때 나를 바라보게 돌려요
+    static func drag(to hand: SIMD3<Float>, start: SIMD3<Float>) {
+        guard let panel else { return }
+        let now = panel.position(relativeTo: nil)
+        if dragging == nil { dragging = now }
+        let panelStart = dragging ?? now
+        let realHand = hand - (now - panelStart)
+        panel.setPosition(panelStart + (realHand - start), relativeTo: nil)
+    }
+
+    /// 놓으면 지금 자리를 내 머리 기준 자리로 기억해요. 걸어가거나 돌아서도 이 자리로 따라와요
+    static func endDrag() {
+        guard let panel, dragging != nil else { return }
+        dragging = nil
+        let h = head() ?? cur ?? (pos: SIMD3<Float>(0, 1.5, 0), yaw: 0)
+        let q = simd_quatf(angle: h.yaw, axis: [0, 1, 0])
+        let p = panel.position(relativeTo: nil)
+        offset = q.inverse.act(p - h.pos)
+        let d = h.pos - p
+        faceTurn = angle(atan2(d.x, d.z) - h.yaw)
+        panel.setOrientation(simd_quatf(angle: h.yaw + faceTurn, axis: [0, 1, 0]), relativeTo: nil)
+        cur = h; goal = h; moving = false; turning = false; turnedFor = 0
     }
 
     static func place(_ panel: Entity, at a: (pos: SIMD3<Float>, yaw: Float)) {
@@ -2496,5 +2536,18 @@ struct DecorBar: View {
         }
         .padding(.leading, 22).padding(.trailing, 8).padding(.vertical, 8)
         .glassBackgroundEffect(in: Capsule())
+    }
+}
+
+/// HUD 패널 아래 손잡이 (visionOS 창 손잡이처럼): 집어서 패널을 원하는 자리로 옮겨요
+struct HUDHandle: View {
+    var body: some View {
+        Capsule()
+            .fill(.white.opacity(0.55))
+            .frame(width: 120, height: 10)
+            .padding(.vertical, 14).padding(.horizontal, 30)
+            .contentShape(Rectangle())
+            .hoverEffect()
+            .accessibilityLabel(String(localized: "패널 옮기기"))
     }
 }

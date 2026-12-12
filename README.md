@@ -21,7 +21,7 @@ An immersive spatial experience for Apple Vision Pro. Step into a lit glass cons
 | Snow | Falls only outside the glass. Change its character from slow, gentle flakes to a swirling flurry |
 | Real moon phase | The moon's phase is calculated from today's date — crescent, half or full — and the moonlight gets brighter as the moon fills |
 | Christmas countdown | Shows the days left until Christmas using time from `time.apple.com`, falling back to the device clock when offline |
-| Follow-along HUD | Floats to the front-right of the user so it is easy to reach with the right hand, and glides back into place when the user walks or turns |
+| Follow-along HUD | Floats to the front-right of the user so it is easy to reach with the right hand, and glides back into place when the user walks or turns. A grab handle under the panel lets users move it anywhere, and it then follows from that spot |
 | Spatial audio | The sound of the fountain comes from the fountain itself; music-box carols loop seamlessly |
 
 ## Problems solved along the way
