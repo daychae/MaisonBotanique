@@ -18,7 +18,7 @@ An immersive spatial experience for Apple Vision Pro. Step into a lit glass cons
 
 ## Demo
 
-A 34-second walkthrough: entering the conservatory, picking an ornament for the tree, dimming the lights, and visitors trying it at the exhibition.
+A 44-second walkthrough: entering the conservatory, picking an ornament for the tree, dimming the lights, changing the snowfall, and visitors trying it at the exhibition.
 
 https://github.com/user-attachments/assets/bb63f775-beac-4533-9689-1f8505e1b6bd
 
