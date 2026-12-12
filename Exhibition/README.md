@@ -7,6 +7,30 @@
 **Spatial Computing & IoT Exhibition** — Thursday, December 3, 2026, 14:30–16:30, NURILAB
 Website: https://spatial-iot-exhibition.vercel.app/ · Poster: [poster.jpg](poster.jpg)
 
+<img src="poster.jpg" alt="Spatial Computing & IoT Exhibition poster" width="360">
+
+### At the exhibition
+
+<p>
+<img src="photos/visitor-putting-on-headset.jpg" alt="A visitor putting on Apple Vision Pro while I guide the demo" width="32%">
+<img src="photos/visitor-in-garden.jpg" alt="A visitor reaching into the conservatory in Apple Vision Pro, with the live view on a monitor" width="32%">
+<img src="photos/visitor-at-station.jpg" alt="A visitor trying the work at the exhibition station" width="32%">
+</p>
+<p>
+<img src="photos/certificate.jpg" alt="Receiving the certificate of participation at the Spatial Computing Exhibition 2026" width="66%">
+</p>
+<p>
+<img src="photos/exhibit-station.jpg" alt="The exhibition station with the scene shown on a laptop" width="32%">
+<img src="photos/venue-poster.jpg" alt="Exhibition signage at NURILAB" width="32%">
+</p>
+
+### More views
+
+<p>
+<img src="tree-fountain.png" alt="The decorated tree and fountain on a snowy night" width="49%">
+<img src="fountain-tree-night.png" alt="The fountain and Christmas tree under the glass dome" width="49%">
+</p>
+
 ## Title
 
 **Maison Botanique: Noël Under Glass**

@@ -11,13 +11,7 @@ An immersive spatial experience for Apple Vision Pro. Step into a lit glass cons
 - **Code**: about 6,900 lines of Swift
 - **Status**: Exhibited in December 2026. Not yet on the App Store; a release is planned.
 
-<p>
-<img src="Exhibition/thumbnail.png" alt="Maison Botanique" width="100%">
-</p>
-<p>
-<img src="Exhibition/tree-fountain.png" alt="The decorated tree and fountain on a snowy night" width="49%">
-<img src="Exhibition/fountain-tree-night.png" alt="The fountain and Christmas tree under the glass dome" width="49%">
-</p>
+![Maison Botanique](Exhibition/thumbnail.png)
 
 ## Demo
 
@@ -30,23 +24,14 @@ https://github.com/user-attachments/assets/e82e1b38-7ce7-415e-bcdd-26524f0bc4bc
 Shown at the **Spatial Computing & IoT Exhibition** — Thursday, December 3, 2026, 14:30–16:30, NURILAB. Visitors put on Apple Vision Pro, walked into the conservatory and decorated the tree themselves.
 
 - Exhibition website: https://spatial-iot-exhibition.vercel.app/
-- Exhibition notes for this work: [Exhibition/README.md](Exhibition/README.md)
-
-<img src="Exhibition/poster.jpg" alt="Spatial Computing & IoT Exhibition poster" width="360">
-
-**At the exhibition**
+- Poster, venue photos and exhibition notes: [Exhibition/README.md](Exhibition/README.md)
 
 <p>
-<img src="Exhibition/photos/visitor-putting-on-headset.jpg" alt="A visitor putting on Apple Vision Pro while I guide the demo" width="32%">
-<img src="Exhibition/photos/visitor-in-garden.jpg" alt="A visitor reaching into the conservatory in Apple Vision Pro, with the live view on a monitor" width="32%">
-<img src="Exhibition/photos/visitor-at-station.jpg" alt="A visitor trying the work at the exhibition station" width="32%">
+<img src="Exhibition/photos/visitor-putting-on-headset.jpg" alt="A visitor putting on Apple Vision Pro while I guide the demo" width="49%">
+<img src="Exhibition/photos/visitor-in-garden.jpg" alt="A visitor reaching into the conservatory in Apple Vision Pro, with the live view on a monitor" width="49%">
 </p>
 <p>
 <img src="Exhibition/photos/certificate.jpg" alt="Receiving the certificate of participation at the Spatial Computing Exhibition 2026" width="66%">
-</p>
-<p>
-<img src="Exhibition/photos/exhibit-station.jpg" alt="The exhibition station with the scene shown on a laptop" width="32%">
-<img src="Exhibition/photos/venue-poster.jpg" alt="Exhibition signage at NURILAB" width="32%">
 </p>
 
 ## Features
