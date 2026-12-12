@@ -1,8 +1,8 @@
 # Maison Botanique: Noël Under Glass
 
-<img src="Exhibition/demo.gif" alt="Walking into the conservatory" width="100%">
-
 An immersive spatial experience for Apple Vision Pro. Step into a lit glass conservatory on a snowy Christmas night, change the lights and the snowfall, and decorate the tree by picking up ornaments and gifts with your hands.
+
+<img src="Exhibition/demo.gif" alt="Walking into the conservatory" width="100%">
 
 - **Role**: Solo project. Concept, spatial and interaction design, 3D asset pipeline (Blender, Tripo), and visionOS development
 - **Platform**: Apple Vision Pro (visionOS 27)
