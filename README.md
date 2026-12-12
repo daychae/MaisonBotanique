@@ -23,6 +23,17 @@ Shown at the **Spatial Computing & IoT Exhibition** — Thursday, December 3, 20
 
 <img src="Exhibition/poster.jpg" alt="Spatial Computing & IoT Exhibition poster" width="360">
 
+**At the exhibition**
+
+<p>
+<img src="Exhibition/photos/visitor-in-garden.jpg" alt="A visitor reaching into the conservatory in Apple Vision Pro, with the live view on a monitor" width="49%">
+<img src="Exhibition/photos/visitor-at-station.jpg" alt="A visitor trying the work at the exhibition station" width="49%">
+</p>
+<p>
+<img src="Exhibition/photos/exhibit-station.jpg" alt="The exhibition station with the scene shown on a laptop" width="32%">
+<img src="Exhibition/photos/venue-poster.jpg" alt="Exhibition signage at NURILAB" width="32%">
+</p>
+
 ## Features
 
 | Feature | Description |

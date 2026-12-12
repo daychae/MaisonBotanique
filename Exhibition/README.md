@@ -47,3 +47,4 @@ The work began with the Christmas decorations that light up city department-stor
 - `tree-fountain.png` — the decorated tree and fountain (1920×1080)
 - `fountain-tree-night.png` — the fountain and tree under the glass dome (1920×1080)
 - `poster.jpg` — exhibition poster
+- `photos/` — photos from the exhibition day (resized, location data removed)

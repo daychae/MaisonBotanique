@@ -27,3 +27,8 @@ Backups/
 *.m4a
 # 앱에서 쓰지 않는 Reality Composer Pro 기본 프로젝트
 **/MyProject.realitycomposerpro/
+
+# 전시 사진 원본(얼굴·위치 정보 포함 가능)은 올리지 않아요. 정리한 사진만 올려요
+Exhibition/photos/IMG_*
+Exhibition/photos/*.mp4
+.DS_Store
