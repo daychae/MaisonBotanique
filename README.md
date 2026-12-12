@@ -1,6 +1,6 @@
 # Maison Botanique: Noël Under Glass
 
-![Walking into the conservatory](Exhibition/demo.gif)
+<img src="Exhibition/demo.gif" alt="Walking into the conservatory" width="100%">
 
 ![Maison Botanique](Exhibition/thumbnail.png)
 
