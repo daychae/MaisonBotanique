@@ -1,5 +1,7 @@
 # Maison Botanique: Noël Under Glass
 
+![Walking into the conservatory](Exhibition/demo.gif)
+
 ![Maison Botanique](Exhibition/thumbnail.png)
 
 ![The decorated tree and fountain on a snowy night](Exhibition/tree-fountain.png)
@@ -13,6 +15,12 @@ An immersive spatial experience for Apple Vision Pro. Step into a lit glass cons
 - **Languages**: English and Korean (String Catalog, follows the device language)
 - **Code**: about 6,800 lines of Swift
 - **Status**: Exhibited in December 2026. Not yet on the App Store; a release is planned.
+
+## Demo
+
+A 34-second walkthrough: entering the conservatory, picking an ornament for the tree, dimming the lights, and visitors trying it at the exhibition.
+
+<!-- DEMO_VIDEO: drag maison-botanique-highlight.mp4 here in GitHub's web editor -->
 
 ## Exhibition
 
@@ -32,6 +40,9 @@ Shown at the **Spatial Computing & IoT Exhibition** — Thursday, December 3, 20
 <p>
 <img src="Exhibition/photos/exhibit-station.jpg" alt="The exhibition station with the scene shown on a laptop" width="32%">
 <img src="Exhibition/photos/venue-poster.jpg" alt="Exhibition signage at NURILAB" width="32%">
+</p>
+<p>
+<img src="Exhibition/photos/certificate.jpg" alt="Receiving the certificate of participation at the Spatial Computing Exhibition 2026" width="66%">
 </p>
 
 ## Features
