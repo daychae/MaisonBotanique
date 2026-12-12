@@ -2,26 +2,28 @@
 
 <img src="Exhibition/demo.gif" alt="Walking into the conservatory" width="100%">
 
-![Maison Botanique](Exhibition/thumbnail.png)
-
-![The decorated tree and fountain on a snowy night](Exhibition/tree-fountain.png)
-
-![The fountain and Christmas tree under the glass dome](Exhibition/fountain-tree-night.png)
-
 An immersive spatial experience for Apple Vision Pro. Step into a lit glass conservatory on a snowy Christmas night, change the lights and the snowfall, and decorate the tree by picking up ornaments and gifts with your hands.
 
+- **Role**: Solo project. Concept, spatial and interaction design, 3D asset pipeline (Blender, Tripo), and visionOS development
 - **Platform**: Apple Vision Pro (visionOS 27)
 - **Tech**: SwiftUI · RealityKit · ARKit, Blender, Python
 - **Languages**: English and Korean (String Catalog, follows the device language)
-- **Code**: about 6,800 lines of Swift
+- **Code**: about 6,900 lines of Swift
 - **Status**: Exhibited in December 2026. Not yet on the App Store; a release is planned.
+
+<p>
+<img src="Exhibition/thumbnail.png" alt="Maison Botanique" width="100%">
+</p>
+<p>
+<img src="Exhibition/tree-fountain.png" alt="The decorated tree and fountain on a snowy night" width="49%">
+<img src="Exhibition/fountain-tree-night.png" alt="The fountain and Christmas tree under the glass dome" width="49%">
+</p>
 
 ## Demo
 
 A 44-second walkthrough: entering the conservatory, picking an ornament for the tree, dimming the lights, changing the snowfall, and visitors trying it at the exhibition.
 
 https://github.com/user-attachments/assets/e82e1b38-7ce7-415e-bcdd-26524f0bc4bc
-
 
 ## Exhibition
 
