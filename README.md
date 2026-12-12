@@ -20,7 +20,8 @@ An immersive spatial experience for Apple Vision Pro. Step into a lit glass cons
 
 A 34-second walkthrough: entering the conservatory, picking an ornament for the tree, dimming the lights, and visitors trying it at the exhibition.
 
-<!-- DEMO_VIDEO: drag maison-botanique-highlight.mp4 here in GitHub's web editor -->
+https://github.com/user-attachments/assets/bb63f775-beac-4533-9689-1f8505e1b6bd
+
 
 ## Exhibition
 
