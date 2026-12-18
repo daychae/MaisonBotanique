@@ -4,7 +4,7 @@
 
 ## Exhibited at
 
-**Spatial Computing & IoT Exhibition** — Thursday, December 3, 2026, 14:30–16:30, Apple Developer Academy @ POSTECH (NURI-LAB)
+**Spatial Computing & IoT Exhibition** — December 3, 2026, Apple Developer Academy @ POSTECH (NURI-LAB)
 Individual project · Nov–Dec 2026 · Advisor: Judy Minji Lee, Tech Mentor
 Website: https://spatial-iot-exhibition.vercel.app/ · Poster: [poster.jpg](poster.jpg)
 
@@ -12,7 +12,7 @@ Website: https://spatial-iot-exhibition.vercel.app/ · Poster: [poster.jpg](post
 
 ### At the exhibition
 
-**Shown.** Spatial Computing & IoT Exhibition, Apple Developer Academy @ POSTECH (NURI-LAB), Dec 3, 2026. I ran one-visitor demos for the full two-hour session, and more people walked in than had booked.
+**Shown.** I ran one-visitor demos for the full two-hour session, and more people walked in than had booked.
 
 **Observations.** I watched each visitor. People decorated the tree the way they would a real one, and they enjoyed it. Visitors told me that hanging the ornaments by hand, and changing the lights and the snow themselves, felt convincingly real.
 

@@ -12,7 +12,7 @@ An immersive spatial experience for Apple Vision Pro. Step into a lit glass cons
 - **Code**: about 6,900 lines of Swift
 - **Status**: Exhibited in December 2026. Not yet on the App Store; a release is planned.
 
-![Maison Botanique](Exhibition/thumbnail.png)
+<img src="Exhibition/conservatory-night.jpg" alt="The glass conservatory from outside on a snowy night" width="100%">
 
 ## Demo
 
@@ -23,8 +23,6 @@ https://github.com/user-attachments/assets/e82e1b38-7ce7-415e-bcdd-26524f0bc4bc
 Full 54-second demo on Vimeo: https://vimeo.com/daychae/maisonbotanique
 
 ## Exhibition
-
-Shown at the **Spatial Computing & IoT Exhibition** — Thursday, December 3, 2026, 14:30–16:30, Apple Developer Academy @ POSTECH (NURI-LAB). Visitors put on Apple Vision Pro, walked into the conservatory and decorated the tree themselves.
 
 **Shown.** Spatial Computing & IoT Exhibition, Apple Developer Academy @ POSTECH (NURI-LAB), Dec 3, 2026. I ran one-visitor demos for the full two-hour session, and more people walked in than had booked.
 
