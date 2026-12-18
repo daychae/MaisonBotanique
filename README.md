@@ -4,9 +4,10 @@ An immersive spatial experience for Apple Vision Pro. Step into a lit glass cons
 
 <img src="Exhibition/demo.gif" alt="Walking into the conservatory" width="100%">
 
-- **Role**: Solo project. Concept, spatial and interaction design, 3D asset pipeline (Blender, Tripo), and visionOS development
+- **Role**: Individual project · Advisor: Judy Minji Lee, Tech Mentor. Concept, spatial and interaction design, 3D asset pipeline (Blender, Tripo), and visionOS development, using Claude Code as an AI coding collaborator
+- **Timeline**: Nov–Dec 2026
 - **Platform**: Apple Vision Pro (visionOS 27)
-- **Tech**: SwiftUI · RealityKit · ARKit, Blender, Python
+- **Tech**: SwiftUI · RealityKit · ARKit, Blender, Python, Tripo AI, Claude Code (AI coding collaborator)
 - **Languages**: English and Korean (String Catalog, follows the device language)
 - **Code**: about 6,900 lines of Swift
 - **Status**: Exhibited in December 2026. Not yet on the App Store; a release is planned.
@@ -19,9 +20,18 @@ A 44-second walkthrough: entering the conservatory, picking an ornament for the 
 
 https://github.com/user-attachments/assets/e82e1b38-7ce7-415e-bcdd-26524f0bc4bc
 
+Full 54-second demo on Vimeo: https://vimeo.com/daychae/maisonbotanique
+
 ## Exhibition
 
-Shown at the **Spatial Computing & IoT Exhibition** — Thursday, December 3, 2026, 14:30–16:30, NURILAB. Visitors put on Apple Vision Pro, walked into the conservatory and decorated the tree themselves.
+Shown at the **Spatial Computing & IoT Exhibition** — Thursday, December 3, 2026, 14:30–16:30, Apple Developer Academy @ POSTECH (NURI-LAB). Visitors put on Apple Vision Pro, walked into the conservatory and decorated the tree themselves.
+
+**Shown.** Spatial Computing & IoT Exhibition, Apple Developer Academy @ POSTECH (NURI-LAB), Dec 3, 2026. I ran one-visitor demos for the full two-hour session, and more people walked in than had booked.
+
+**Observations.** I watched each visitor. People decorated the tree the way they would a real one, and they enjoyed it. Visitors told me that hanging the ornaments by hand, and changing the lights and the snow themselves, felt convincingly real.
+
+> "The coolest piece in the exhibition."
+> — A visitor, Spatial Computing & IoT Exhibition, Dec 3, 2026 (translated from Korean)
 
 - Exhibition website: https://spatial-iot-exhibition.vercel.app/
 - Poster, venue photos and exhibition notes: [Exhibition/README.md](Exhibition/README.md)
@@ -39,10 +49,11 @@ Shown at the **Spatial Computing & IoT Exhibition** — Thursday, December 3, 20
 | Feature | Description |
 |---|---|
 | Immersive glass conservatory | Walk around a life-size conservatory with an iron-and-glass dome, a fountain, flower beds and a Christmas tree |
-| Decorate by hand | Pinch to pick up ornaments and gifts and move them. Ornaments placed near the tree hang on its branches; gifts settle on the floor under the tree |
+| Decorate by hand | Pinch to pick up ornaments and gifts and move them. Ornaments released near the tree hang on the closest branch; gifts and lanterns settle on the floor beneath it |
 | Lighting control | Adjust string lights, tree lights, candles, path lights, lamp posts and moonlight as separate groups. Bulbs flicker softly like incandescent lights |
 | Snow | Falls only outside the glass. Change its character from slow, gentle flakes to a swirling flurry |
 | Real moon phase | The moon's phase is calculated from today's date — crescent, half or full — and the moonlight gets brighter as the moon fills |
+| Move without walking | A "To tree" button brings the visitor to the tree, and "To entrance" returns them. Walking in a headset is a burden for first-time users, and walking safely needs a wide, empty, flat floor, which the exhibition space could not provide. User testing showed that moving quickly through the conservatory could crash the app, because it was running close to the headset's memory limit. (see below) |
 | Christmas countdown | Shows the days left until Christmas using time from `time.apple.com`, falling back to the device clock when offline |
 | Follow-along HUD | Floats to the front-right of the user so it is easy to reach with the right hand, and glides back into place when the user walks or turns. A grab handle under the panel lets users move it anywhere, and it then follows from that spot |
 | Spatial audio | The sound of the fountain comes from the fountain itself; music-box carols loop seamlessly |
@@ -60,7 +71,7 @@ Instead of rebuilding the scene from scratch, I kept the Blender scene as the sk
 Swapping in heavier models increased memory use, which led to the next problem.
 
 ### Reducing memory (app crashes)
-The app crashed when choosing decorations, so I reduced memory in stages:
+The app crashed when choosing decorations, and in user testing it also closed when testers moved quickly through the conservatory. For the exhibition version I designed the experience to be enjoyed from one spot (the "To tree" button) and reduced memory in stages:
 - Removed 156 original objects (about 900k faces) in the conservatory model that had become invisible after being replaced by Tripo models, at the USD level (25 MB → 1.6 MB) — `Tools/strip_usda.py`
 - Removed 47 unused objects from the Christmas decoration set
 - Stopped loading the original flower models; replacements are scaled to pre-measured sizes instead
