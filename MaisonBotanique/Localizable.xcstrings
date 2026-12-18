@@ -1321,6 +1321,74 @@
           }
         }
       }
+    },
+    "눈 내리는 밤의 유리 온실. 손으로 트리를 꾸며 보세요.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A glass conservatory on a snowy night. Decorate the tree by hand."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "눈 내리는 밤의 유리 온실. 손으로 트리를 꾸며 보세요."
+          }
+        }
+      }
+    },
+    "온실로 들어가기": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the conservatory"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "온실로 들어가기"
+          }
+        }
+      }
+    },
+    "온실을 준비하는 중…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparing the conservatory…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "온실을 준비하는 중…"
+          }
+        }
+      }
+    },
+    "온실을 열지 못했어요. 다시 눌러 주세요.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The conservatory could not open. Please try again."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "온실을 열지 못했어요. 다시 눌러 주세요."
+          }
+        }
+      }
     }
   },
   "version": "1.0"

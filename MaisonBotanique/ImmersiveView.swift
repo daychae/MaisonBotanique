@@ -8,10 +8,13 @@ import SwiftUI
 import RealityKit
 
 struct ImmersiveView: View {
+    @Environment(AppModel.self) private var appModel
+
     var body: some View {
         RealityView { content, attachments in
             let scene = await StudioLilyScene.build()
             content.add(scene)
+            appModel.sceneReady = true   // 시작 창을 닫는 신호
             Soundscape.startPending()   // 장면이 붙은 뒤에 소리를 틀어요
             Teleport.garden = scene.findEntity(named: "Garden")
             // 크리스마스 HUD: 상태 막대, 조명·눈·장식·소리 쪽 (내 오른쪽 앞, 내가 움직이면 따라와요. 아래 손잡이로 옮길 수 있어요)
