@@ -4,7 +4,7 @@
 //
 //  Created by Day Chae on 11/28/26.
 //
-//  시작 화면: 앱 이름, 한 줄 소개, "온실로 들어가기" 버튼.
+//  시작 화면: 앱 이름, 부제(Noël Under Glass), 한 줄 소개, "온실로 들어가기" 버튼.
 //  버튼을 누르면 온실(몰입 공간)을 열고, 장면이 준비되면 이 창은 닫혀요.
 //  온실에서 나오면 MaisonBotaniqueApp 이 이 창을 다시 열어요.
 //
@@ -28,6 +28,10 @@ struct ContentView: View {
             Text(verbatim: "Maison Botanique")
                 .font(.extraLargeTitle)
                 .foregroundStyle(.white)
+            Text(verbatim: "Noël Under Glass")
+                .font(.title.italic())
+                .foregroundStyle(.white.opacity(0.92))
+                .padding(.top, -8)
             Text("눈 내리는 밤의 유리 온실. 손으로 트리를 꾸며 보세요.")
                 .font(.title3)
                 .foregroundStyle(.white.opacity(0.92))
