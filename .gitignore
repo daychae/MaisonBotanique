@@ -38,3 +38,7 @@ Blender/
 
 # 디자인 작업 파일 (앱 아이콘 시안, 데모 영상, 썸네일 등) — 저장소에 올리지 않아요
 Design/
+
+# 아이콘 작업 메모와 예전 시안용 스크립트 — 저장소에 올리지 않아요
+ICON_TASK.md
+Tools/make_app_icons.py
