@@ -32,3 +32,6 @@ Backups/
 Exhibition/photos/IMG_*
 Exhibition/photos/*.mp4
 .DS_Store
+
+# Local Blender source scenes and scripts
+Blender/
