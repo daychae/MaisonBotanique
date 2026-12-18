@@ -35,3 +35,6 @@ Exhibition/photos/*.mp4
 
 # Local Blender source scenes and scripts
 Blender/
+
+# 디자인 작업 파일 (앱 아이콘 시안, 데모 영상, 썸네일 등) — 저장소에 올리지 않아요
+Design/
