@@ -15,7 +15,9 @@
 import SwiftUI
 import RealityKit
 import Network
-import CoreLocation
+#if LIVE_WEATHER_LOCATION
+import CoreLocation   // 날씨를 다시 켤 때만 써요 (빌드 설정에 LIVE_WEATHER_LOCATION 과 위치 사용 안내 문구를 함께 넣어야 해요)
+#endif
 import ARKit
 import QuartzCore
 
@@ -1628,6 +1630,17 @@ enum WeatherService {
     }
 }
 
+#if !LIVE_WEATHER_LOCATION
+/// 이번 버전은 날씨를 빼 두어서 위치를 묻지 않아요. 항상 기본 위치를 돌려줘요.
+@MainActor
+final class Locator {
+    struct Spot { let latitude: Double; let longitude: Double; let isFallback: Bool }
+    func current() async -> Spot {
+        Spot(latitude: ChristmasSettings.fallbackLatitude,
+             longitude: ChristmasSettings.fallbackLongitude, isFallback: true)
+    }
+}
+#else
 /// 현재 위치 (허락하지 않으면 서울 시청으로)
 @MainActor
 final class Locator: NSObject, CLLocationManagerDelegate {
@@ -1677,6 +1690,7 @@ final class Locator: NSObject, CLLocationManagerDelegate {
         }
     }
 }
+#endif
 
 // MARK: - HUD 따라오기
 
