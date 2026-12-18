@@ -1702,13 +1702,22 @@ enum HUDFollow {
     static weak var panel: Entity?
     /// 머리 기준 HUD 자리: 오른쪽 0.6m (오른손으로 누르기 편하게), 눈보다 0.22m 아래, 앞 0.85m. 나를 향해 0.55rad 돌아 있어요
     /// 손잡이로 옮기면 바뀌어요 (앱을 다시 켜면 기본 자리로)
-    static var offset = SIMD3<Float>(0.6, -0.22, -0.85)
-    static var faceTurn: Float = -0.55
+    static var offset = SIMD3<Float>(shot("shotHUDX", 0.6), shot("shotHUDY", -0.22), -0.85)
+    static var faceTurn: Float = shot("shotHUDTurn", -0.55)
     /// 패널 아래 손잡이: 집어서 옮기면 그 자리가 내 기준 새 자리가 돼요
     static weak var handle: Entity?
     static var dragging: SIMD3<Float>?   // 집은 순간의 패널 위치
-    static let fallbackPosition = SIMD3<Float>(0.6, 1.3, -0.85)
-    static let fallbackOrientation = simd_quatf(angle: -0.55, axis: [0, 1, 0])
+    static let fallbackPosition = SIMD3<Float>(shot("shotHUDX", 0.6), 1.52 + shot("shotHUDY", -0.22), -0.85)
+    static let fallbackOrientation = simd_quatf(angle: shot("shotHUDTurn", -0.55), axis: [0, 1, 0])
+    /// 스크린샷용: 시뮬레이터에서만 실행 인자로 패널 자리를 바꿀 수 있어요 (시야가 좁아서 패널이 잘리기 때문).
+    /// 예) xcrun simctl launch <기기> <번들 ID> -shotHUDX 0.3 -shotHUDY -0.12 -shotHUDTurn -0.3
+    /// 실제 기기 빌드에서는 항상 기본값을 써요.
+    static func shot(_ key: String, _ value: Float) -> Float {
+        #if targetEnvironment(simulator)
+        if UserDefaults.standard.object(forKey: key) != nil { return UserDefaults.standard.float(forKey: key) }
+        #endif
+        return value
+    }
     /// 이만큼 걸어가면 따라와요 (m)
     static let moveReach: Float = 0.3
     /// 이만큼 돌아선 채로 turnHold 초가 지나면 따라 돌아와요 (rad)
