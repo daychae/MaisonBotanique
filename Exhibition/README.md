@@ -12,16 +12,13 @@ Website: https://spatial-iot-exhibition.vercel.app/ · Poster: [poster.jpg](post
 ### At the exhibition
 
 <p>
-<img src="photos/visitor-putting-on-headset.jpg" alt="A visitor putting on Apple Vision Pro while I guide the demo" width="32%">
-<img src="photos/visitor-in-garden.jpg" alt="A visitor reaching into the conservatory in Apple Vision Pro, with the live view on a monitor" width="32%">
-<img src="photos/visitor-at-station.jpg" alt="A visitor trying the work at the exhibition station" width="32%">
+<img src="photos/visitor-putting-on-headset.jpg" alt="A visitor putting on Apple Vision Pro while I guide the demo" width="32.5%">
+<img src="photos/visitor-in-garden.jpg" alt="A visitor reaching into the conservatory in Apple Vision Pro, with the live view on a monitor" width="32.5%">
+<img src="photos/visitor-at-station.jpg" alt="A visitor trying the work at the exhibition station" width="32.5%">
 </p>
 <p>
-<img src="photos/certificate.jpg" alt="Receiving the certificate of participation at the Spatial Computing Exhibition 2026" width="66%">
-</p>
-<p>
-<img src="photos/exhibit-station.jpg" alt="The exhibition station with the scene shown on a laptop" width="32%">
-<img src="photos/venue-poster.jpg" alt="Exhibition signage at NURILAB" width="32%">
+<img src="photos/certificate.jpg" alt="Receiving the certificate of participation at the Spatial Computing Exhibition 2026" width="68%">
+<img src="photos/venue-poster.jpg" alt="Exhibition signage at NURILAB" width="29%">
 </p>
 
 ### More views
