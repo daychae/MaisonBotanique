@@ -22,7 +22,7 @@ enum EmptyBench {
         iron.metallic = .init(scale: 0.35)
         iron.faceCulling = .none
         func tube(_ pts: [SIMD3<Float>], _ r: Float) {
-            root.addChild(ModelEntity(mesh: MeshKit.tube(pts, radius: r, sides: 10), materials: [iron]))
+            root.addChild(ModelEntity(mesh: MeshKit.tube(pts, radius: r, sides: Perf.lite ? 6 : 10), materials: [iron]))
         }
         // 앉는 판 6줄
         let slat = MeshResource.generateBox(width: 1.30, height: 0.024, depth: 0.06, cornerRadius: 0.006)

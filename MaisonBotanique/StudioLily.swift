@@ -114,11 +114,10 @@ enum StudioLilyScene {
             "Orchid_Lilac": 0.03565, "Orchid_White": 0.03565, "Silk_Peony": 0.114898, "Silk_Ranunculus": 0.084441]
         let skipOriginal = Set(names.filter { knownHeight[$0] != nil && real($0) != nil })
         let files = Set(names).subtracting(skipOriginal).union(names.compactMap(real))
-        var loaded: [String: Entity] = await withTaskGroup(of: (String, Entity?).self) { group in
-            for file in files { group.addTask { @MainActor in (file, try? await Entity(named: file, in: .main)) } }
-            var out: [String: Entity] = [:]
-            for await (file, e) in group { if let e { out[file] = e } }
-            return out
+        // 한꺼번에 불러오면 순간적으로 메모리와 처리량이 치솟아요 → 하나씩 차례로 불러와요
+        var loaded: [String: Entity] = [:]
+        for file in files.sorted() {
+            if let e = try? await Entity(named: Perf.asset(file), in: .main) { loaded[file] = e }
         }
         for name in skipOriginal {
             guard let r = real(name), let tripoSource = loaded[r], let target = knownHeight[name] else { continue }
@@ -151,7 +150,9 @@ enum StudioLilyScene {
 
         // 화단에서 솟은 포인트 꽃 (줄기 + 꽃머리)
         var mothChapters = Set<String>()
-        for f in spec.flowers {
+        for (index, f) in spec.flowers.enumerated() {
+            // 가벼운 설정(구형 기기): 화단의 포인트 꽃은 하나 걸러 하나만 심어요
+            if Perf.lite, index % 2 == 1 { continue }
             let head = v3(f.position), start = v3(f.stemStart)
             // 줄기 밑동을 축으로 줄기와 꽃을 한 묶음으로 (숨은 꽃은 이 축을 중심으로 흔들려요)
             let pivot = Entity()
@@ -192,7 +193,8 @@ enum StudioLilyScene {
         bench.orientation = simd_quatf(angle: spec.bouquet.yaw, axis: [0, 1, 0])
         bench.scale = SIMD3(repeating: spec.bouquet.scale)
         garden.addChild(bench)
-        addArrangement(to: bench, base: .zero, templates: templates, fallback: fallback)
+        // 가벼운 설정(구형 기기): 작은 꽃다발 하나가 삼각형 15만 개라서 놓지 않아요
+        if !Perf.lite { addArrangement(to: bench, base: .zero, templates: templates, fallback: fallback) }
 
         // 빈 벤치: 분수 둘레 벽돌길(오른쪽 앞)에서 분수를 바라봐요
         let emptyBench = EmptyBench.make()
@@ -2177,14 +2179,16 @@ enum FountainFlow {
 
         // 2) 윗접시 둘레에서 넘쳐 흐르는 물막(makeSheets) 위로 떨어지는 굵은 물방울: 물막이 반짝이며 부서지는 느낌
         //    (테두리 1.615m → 수반 0.53m 까지 약 0.47초, 바깥으로 약 15cm 퍼져 반지름 0.95m 에 떨어져요)
-        let n = curtainSegments
+        // 가벼운 설정(구형 기기): 물방울 조각을 4분의 1로 줄이고 조각마다 그만큼 더 뿜어요
+        let n = Perf.lite ? max(4, curtainSegments / 4) : curtainSegments
+        let boost: Float = Float(curtainSegments) / Float(n)
         let chord = 2 * bowlRim * sin(.pi / Float(n))
         let fall = (2 * (bowlWaterY - poolY) / 9.8).squareRoot()
         for i in 0..<n {
             let a = (Float(i) + 0.5) / Float(n) * 2 * .pi
             let out = SIMD3<Float>(cos(a), 0, sin(a))
             let yaw = .pi / 2 - a                 // 조각의 +z 가 바깥을 향하게
-            var sheet = drops(rate: 45, life: Double(fall) - 0.01, size: 0.005, alpha: 0.4)
+            var sheet = drops(rate: 45 * boost, life: Double(fall) - 0.01, size: 0.005, alpha: 0.4)
             sheet.emitterShape = .box; sheet.emitterShapeSize = [chord, 0.003, 0.004]
             sheet.birthDirection = .local; sheet.emissionDirection = simd_normalize(SIMD3<Float>(0, -0.25, 1))
             sheet.speed = 0.31; sheet.speedVariation = 0.06
@@ -2193,7 +2197,7 @@ enum FountainFlow {
             add("FountainCurtain\(i)", at: out * bowlRim + [0, bowlWaterY + 0.003, 0], yaw: yaw, sheet)
             // 수반에 떨어지는 자리: 작은 물방울이 튀어 올라요
             let land = bowlRim + 0.012 + sheetOut * fall
-            var splash = drops(rate: 220, life: 0.24, size: 0.0065, alpha: 0.42)
+            var splash = drops(rate: 220 * boost, life: 0.24, size: 0.0065, alpha: 0.42)
             splash.emitterShape = .box; splash.emitterShapeSize = [chord * land / bowlRim, 0.002, 0.05]
             splash.birthDirection = .world; splash.emissionDirection = [0, 1, 0]
             splash.speed = 0.55; splash.speedVariation = 0.25

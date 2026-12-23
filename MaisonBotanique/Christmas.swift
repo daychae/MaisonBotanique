@@ -415,6 +415,17 @@ enum ChristmasLights {
 
     static func addPoint(name: String, at p: SIMD3<Float>, watts: Float, color: SIMD3<Float>, in parent: Entity) {
         guard let g = group(forName: name) else { return }
+        // 가벼운 설정(구형 기기): 점 조명 수를 줄여요. 야외 가로등은 빛 번짐(스프라이트)만 남기고,
+        // 실내 채움 조명은 다섯 중 하나만 남겨 그만큼 밝게 하고, 벤치 옆 랜턴은 불꽃(스스로 빛나는 재질)만 남겨요
+        var watts = watts
+        if Perf.lite {
+            if name.contains("OutdoorLamp") || name.contains("LanternBench") { return }
+            if name.contains("Fill") {
+                let index = Int(name.reversed().prefix { $0.isNumber }.reversed().map(String.init).joined()) ?? 0
+                guard index % 5 == 0 else { return }
+                watts *= 3.0
+            }
+        }
         let e = Entity()
         e.name = "XL_" + name
         e.position = p
@@ -559,7 +570,11 @@ enum Snowfall {
         root.name = "Snowfall"
         garden.addChild(root)
         // (반지름, 개수, 상자 한 변): 상자는 축에 맞춰 놓아서 가장 가까운 모서리 = 반지름 - 한 변 × 0.707
-        for ring in [(r: Float(10.2), n: 18, size: Float(3.2)), (r: Float(15), n: 18, size: Float(5.4)), (r: Float(22), n: 20, size: Float(7.6))] {
+        // 가벼운 설정(구형 기기): 눈 상자를 56개에서 18개로 줄여요 (가까운 두 고리만, 절반씩)
+        let rings: [(r: Float, n: Int, size: Float)] = Perf.lite
+            ? [(10.2, 9, 3.2), (15, 9, 5.4)]
+            : [(10.2, 18, 3.2), (15, 18, 5.4), (22, 20, 7.6)]
+        for ring in rings {
             for k in 0..<ring.n {
                 let a = Float(k) / Float(ring.n) * 2 * .pi
                 var c = SIMD2<Float>(sin(a) * ring.r, cos(a) * ring.r)

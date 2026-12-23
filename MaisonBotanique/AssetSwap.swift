@@ -54,7 +54,13 @@ enum AssetSwap {
         garden.addChild(holder)
         root = holder
         var placed = 0
+        var farTrees = 0
         for p in spec.place {
+            // 가벼운 설정(구형 기기): 온실 밖 눈 덮인 나무는 하나 걸러 하나만 놓아요 (삼각형 수 절약)
+            if Perf.lite, p.asset == "Tripo_SnowyCypress" {
+                farTrees += 1
+                if farTrees % 2 == 0 { continue }
+            }
             guard let t = await template(p.asset) else { continue }
             let e = t.entity.clone(recursive: true)
             e.position = SIMD3(p.position[0], p.position[1], p.position[2])
@@ -92,7 +98,7 @@ enum AssetSwap {
 
     static func template(_ name: String) async -> (entity: Entity, height: Float)? {
         if let t = templates[name] { return t }
-        guard let e = try? await Entity(named: name, in: .main) else { return nil }
+        guard let e = try? await Entity(named: Perf.asset(name), in: .main) else { return nil }
         e.name = name
         let h = e.visualBounds(relativeTo: e).extents.y
         templates[name] = (e, h)
@@ -684,9 +690,11 @@ enum TreeDecor {
         root.addChild(glow)
         Twinkle.glow = glow
         // 트리 안쪽에서 퍼지는 따뜻한 빛 (전구가 트리 전체를 감싼 느낌)
-        for h in [Float(0.3), 0.55, 0.8] {
+        // 가벼운 설정(구형 기기): 세 개 대신 가운데 하나만, 그만큼 밝고 넓게
+        for h in (Perf.lite ? [Float(0.55)] : [Float(0.3), 0.55, 0.8]) {
             let l = Entity(); l.position = [c.x, minY + (maxY - minY) * h, c.z]
-            l.components.set(PointLightComponent(color: UIColor(red: 1, green: 0.66, blue: 0.32, alpha: 1), intensity: 22000, attenuationRadius: 4))
+            l.components.set(PointLightComponent(color: UIColor(red: 1, green: 0.66, blue: 0.32, alpha: 1),
+                                                 intensity: Perf.lite ? 50000 : 22000, attenuationRadius: Perf.lite ? 5.5 : 4))
             root.addChild(l)
         }
 

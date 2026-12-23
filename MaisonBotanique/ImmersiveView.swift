@@ -14,6 +14,7 @@ struct ImmersiveView: View {
         RealityView { content, attachments in
             let scene = await StudioLilyScene.build()
             content.add(scene)
+            Perf.report(scene)
             appModel.sceneReady = true   // 시작 창을 닫는 신호
             Soundscape.startPending()   // 장면이 붙은 뒤에 소리를 틀어요
             Teleport.garden = scene.findEntity(named: "Garden")
